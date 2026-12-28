@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Models Are Not Enough: Friction, Physical Form, and Developmental Evolution Beyond the Anthropocentric Frame</title>
+  <style>
+  :root {
+    --ink: #111827;
+    --muted: #4b5563;
+    --accent: #0f766e;
+    --border: #d1d5db;
+    --bg-code: #f8fafc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 36px 24px 64px;
+    background: #f3f4f6;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Microsoft YaHei", "PingFang SC", serif;
+    line-height: 1.64;
+    font-size: 15.5px;
+  }
+  .paper {
+    max-width: 1040px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 48px 56px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+  }
+  h1 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 22.5px;
+    line-height: 1.30;
+    margin: 0 0 12px;
+    color: #0f172a;
+  }
+  h2 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    margin: 28px 0 10px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #e2e8f0;
+    color: #0f172a;
+  }
+  h3 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 15.5px;
+    margin: 20px 0 8px;
+    color: #1e293b;
+  }
+  h4 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    margin: 15px 0 6px;
+    color: #334155;
+  }
+  p { margin: 9px 0; text-align: justify; }
+  ul, ol { margin: 9px 0 13px 24px; padding: 0; }
+  li { margin: 5px 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+  code {
+    font-family: Consolas, "Cascadia Mono", Menlo, monospace;
+    font-size: 0.87em;
+    background: #f1f5f9;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--bg-code);
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 12px 15px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.48;
+  }
+  pre code { background: transparent; padding: 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12.0px;
+    line-height: 1.42;
+  }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; break-inside: avoid; }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+  th {
+    background: #f1f5f9;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  tr:nth-child(even) td { background: #fafafa; }
+  .math-display {
+    text-align: center;
+    margin: 13px 0;
+    font-size: 15px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .figure-box {
+    margin: 20px 0;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .figure-box svg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+  .figure-caption {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+    text-align: left;
+    line-height: 1.45;
+  }
+  .print-banner {
+    max-width: 1040px;
+    margin: 0 auto 12px;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+  }
+  @media print {
+    @page { size: A4; margin: 14mm 13mm; }
+    body { background: #ffffff; padding: 0; font-size: 9.8pt; line-height: 1.52; }
+    .paper { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+    .print-banner { display: none; }
+    h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+    pre, .figure-box, .math-display { page-break-inside: avoid; break-inside: avoid; }
+    table { page-break-inside: auto; break-inside: auto; font-size: 8.1pt; }
+  }
+</style>
+</head>
+<body>
+  <div class="print-banner"><span>Luminea Research · Project Horizon — Conceptual Position Paper &amp; Research Agenda (2026)</span><span>Print / Save as PDF ready (Zero external CDN)</span></div>
+  <article class="paper">
+<h1>World Models Are Not Enough: Friction, Physical Form, and Developmental Evolution Beyond the Anthropocentric Frame</h1>
+<p><strong>A Conceptual Position Paper and Research Agenda Derived from the 2026 Luminea Research Empirical Cycle</strong></p>
+<p><strong>Author:</strong> Martin Schweizer<br> <strong>Affiliation:</strong> Luminea Research — Independent AI Research, Munich, Germany<br> <strong>Date:</strong> December 28, 2026<br> <strong>Document Type:</strong> Conceptual Position Paper &amp; Research Agenda (<code>v1.0.0</code>)<br> <strong>License:</strong> Text &amp; Figures CC-BY-4.0 · Accompanying Code Apache-2.0<br> <strong>Repository:</strong> https://github.com/Luminea-Research/horizon</p>
+<hr>
+<h2>Abstract</h2>
+<p>Contemporary artificial intelligence is predominantly designed, developed, and evaluated against an anthropocentric standard: how effectively a system reproduces human language, solves human-formulated exams, or aligns with human preference ratings. Because large language models (LLMs) operate over text—a compressed cultural artifact of human perception—they remain structurally anchored inside the human cognitive frame. Joint Embedding Predictive Architectures (JEPAs), especially recent action-conditioned extensions such as V-JEPA 2-AC, represent a promising intermediate step within the broader class of latent world models by shifting prediction from discrete linguistic tokens or noisy raw pixels to abstract latent states of physical environments. Drawing on the empirical findings and boundary conditions of five open studies conducted during the 2026 Luminea Research cycle (<em>Prüfstein</em>, <em>Sensorium</em>, <em>Chiasma</em>, <em>Karyon</em>, and <em>Agora</em>—three of them cryptographically preregistered), this position paper argues that latent world models alone cannot generate open-ended adaptive intelligence. We outline a substrate-neutral, five-layer conceptual framework—spanning (1) physical form, energy budget, and structural wear; (2) latent, action- and interoception-conditioned world models combined with cross-context transfer and social learning; (3) finite life cycles, developmental blueprints, and genetic variation; (4) exogenous environmental change and open-ended niche construction; and (5) mutual world-modeling, social structure, and culture—driven across all layers by the interplay of <strong>friction</strong> and <strong>internal drive</strong>. Finally, we examine why genuine general intelligence will likely exceed complete human comprehension, discuss the open question of biological or bio-hybrid substrates, and propose four falsifiable experimental benchmarks as an open invitation to research groups with larger compute and physically embodied 3D environments.</p>
+<hr>
+<h2>1. Introduction: Beyond the Anthropocentric Mirror</h2>
+<p>Most current definitions of &quot;general intelligence&quot; in machine learning are implicitly anthropocentric. Systems are designed around human text corpora, trained via human preference feedback, and graded on benchmarks derived from human educational curricula and workflows. While this paradigm yields powerful engineering tools, it imposes a structural ceiling: a model built exclusively on human documentation reads a second-hand shadow of physical reality, filtered through human sensory organs, human language, and human conceptual categories.</p>
+<p>The biologist Jakob von Uexküll (1909) introduced the concept of <em>Umwelt</em> to describe the species-specific perceptual and behavioral world actively constituted by an organism&#x27;s sensory and motor apparatus. Human cognition is itself an evolved biological <em>Umwelt</em>, shaped by terrestrial physics at intermediate spatial and temporal scales, linear cause-and-effect narratives, and small-group social survival. Evaluating artificial intelligence solely by how well it imitates human outputs or solves human-posed problems confuses <strong>human-likeness</strong> with <strong>general intelligence</strong>.</p>
+<p>A broader scientific objective is neither to replace human beings nor merely to imitate them, but to investigate the principles by which an adaptive system can build a perspective on reality that <strong>complements and surpasses</strong> human perceptual, cognitive, and documentary limits. Of course, any embodied agent still constitutes its own <em>Umwelt</em> rather than an absolute &quot;view from nowhere&quot;—yet stepping outside the specifically <em>human</em> sensory and linguistic frame opens degrees of freedom that text-trained models cannot access.</p>
+<p>If a system is to move beyond the anthropocentric mirror, human approval cannot remain its sole epistemic arbiter (distinct from societal oversight and safety governance, which remain human responsibilities). We do not claim to know whether physical reality is the <em>only</em> conceivable non-anthropocentric standard—other standards beyond current human reach may exist—but as a pragmatic, testable assumption within this framework, <strong>physical reality itself</strong> offers a viable epistemic arbiter: causal predictive accuracy under unseen interventions, physical persistence under environmental resistance, and the discovery of regularities that hold independently of whether a human observer first formulated them.</p>
+<hr>
+<h2>2. Empirical Grounding: Lessons and Bounds of the 2026 Luminea Cycle</h2>
+<p>Conceptual frameworks in artificial intelligence gain discipline when anchored in empirical limits. Throughout 2026, Luminea Research executed five open, reproducible studies—one exploratory contamination-free symbolic discovery benchmark (<em>Prüfstein</em>), one multi-stage embodied simulation (<em>Sensorium</em>), and three cryptographically preregistered evolutionary studies with locked holdouts and falsifiable truth tables (<em>Chiasma</em>, <em>Karyon</em>, and <em>Agora</em>). Table 1 summarizes the main findings and where compact, finite-compute setups reached their bounds.</p>
+<table><thead><tr><th>Study (2026)</th><th>Concept DOI</th><th>Core Mechanism Tested</th><th>Confirmed / Positive Findings</th><th>Empirical Bounds &amp; Negative Results</th></tr></thead><tbody><tr><td><strong>Prüfstein</strong> <em>(exploratory)</em></td><td><code>10.5281/zenodo.24832775</code></td><td>Active near-field sampling &amp; 1,000-point far-field symbolic law discovery across 4 LLM families (<i>N = 52</i> blind laws)</td><td>Contamination-free far-field verification separates genuine law recovery from polynomial curve fitting (0/21 OLS solves)</td><td>Two-stage cross-provider residual fitting (32.7%) did not significantly beat solo restarts (25.0%, <i>p = 0.219</i>); early budget exhaustion distorted secondary query-count metrics</td></tr><tr><td><strong>Sensorium</strong> <em>(open multi-stage)</em></td><td><code>10.5281/zenodo.24982881</code></td><td>Efference-coupled sensorimotor control, activity-aligned recombination, and receiver signal filtering (<i>k = 30</i> worlds/assay)</td><td>Active movement beat mismatched-motor yoking (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 1.86× 10<sup>-8</sup></i>), while a passive twin supplied with true efference copy was statistically equivalent (0.400 vs. 0.441); activity alignment repaired multi-founder crossover loss; pre-action signal filtering raised intake under 58% deception (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 0.0201</i>)</td><td>Two-parent recombination matched clonal mutation up to <i>5×</i> pathogen virulence (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 1.0</i>); additive neuro-symbolic coupling was sub-additive</td></tr><tr><td><strong>Chiasma</strong> <em>(preregistered)</em></td><td><code>10.5281/zenodo.25014818</code></td><td>Spectral Fiedler subgraph crossover on directly encoded recurrent neural networks (17 arms, <i>k = 50</i>, <i>G = 3,000</i>)</td><td>Homologous 50:50 weight averaging overtook discrete cutting by <i>G = 3,000</i> (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 0.0027</i>), though without surpassing clonal evolution (<i>p = 0.141</i>)</td><td>Primary hypothesis refuted in the opposite direction (Row 5): direct subgraph splicing harmed fitness even in smooth habitats (<i>-0.0924</i>) and collapsed network topology</td></tr><tr><td><strong>Karyon</strong> <em>(preregistered)</em></td><td><code>10.5281/zenodo.25094649</code></td><td>Diploid chromosomes (<code>2n</code>, 64 loci) &amp; indirect receptor–ligand morphogenesis (16 arms, <i>k = 100</i>, <i>G = 5,760</i>; 9.44B lifetimes)</td><td>Confirmed regime-specific advantage (Row 2): no significant static harm in E0 (marginal Wilcoxon-TOST <i>p = 0.046</i>, <i>t</i>-TOST <i>p = 0.074</i>); meiosis purged partially recessive load (+0.1269, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 2.90× 10<sup>-7</sup></i>, <i>k<sub><span style="font-style:normal">min</span></sub> = 0.00</i> in 100/100 worlds); chromosomal linkage beat free shuffling</td><td>Without mutational load, obligate meiosis did not beat clonal lines in E1/E2 (nominal negative trend in E1, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 0.0504</i>); haploid clones led under per-allele mutation matching; 2:1 transmission cost collapsed a parent-controlled sex modifier to 0.14%</td></tr><tr><td><strong>Agora</strong> <em>(preregistered)</em></td><td><code>10.5281/zenodo.25501976</code></td><td>Integration of diploid development, 120° active gaze, interoceptive prediction error, 3-factor Oja plasticity, overlapping generations, and Red-Queen social coevolution (11 arms, <i>k = 100</i>, <i>G = 4,800</i>; 2.70B lifetimes)</td><td>Spontaneous synchronous co-harvesting (by-product mutualism: <i>+5.74</i> to <i>+8.72</i> net harvests/group/episode above random walk); positive prediction-error trend (<i>p<sub><span style="font-style:normal">raw</span></sub> = 0.00481</i>, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 0.0289 &gt; 0.025</i>)</td><td>Official verdict Row 5 (<code>INCONCLUSIVE_NULL</code>): 0/6 confirmatory pillars Holm-significant; social-to-solo transfer reversed (<i>d<sub>z</sub> = -1.410</i>); social meiosis trailed apomixis in mean (<i>-0.0207</i>, median <i>-0.0023</i>) driven by 7 clonal outlier worlds; communication (<i>S5</i>) and social learning (<i>S7</i>) did not evolve</td></tr></tbody></table>
+<p>Three overarching lessons emerge from this cycle:</p>
+<ol><li><strong>Direct subgraph splicing harms evolved recurrent networks; indirect development removes baseline splicing harm, but does not by itself create ecological demand for sex.</strong> Moving from direct network splicing (<em>Chiasma</em>) to positionally homologous diploid chromosomes with indirect morphogenesis (<em>Karyon</em>) avoided significant static harm and cleanly reproduced meiotic load purging (while activity alignment in <em>Sensorium</em> already repaired multi-founder crossover loss). Yet in load-free stationary or periodically switching 2D tasks, clonal inheritance remained equally strong or stronger.</li><li><strong>Exogenously specified 2D arenas exhibit a flat performance ceiling.</strong> In <em>Agora</em>, although resource rules permuted every 160 generations and storms, theft, and Red-Queen dynamics were built in, all arms reached a similar negative net-energy ceiling (<i>-0.08</i> to <i>-0.11</i>), with the full social system (<i>-0.0993</i>) matching the static solo baseline (<i>-0.0989</i>) and clonal apomixis leading in mean only through 7 high-fitness outlier worlds. Active gaze, recurrent plasticity, and communication channels did not confer measurable selective advantages in this low-dimensional 2D setting.</li><li><strong>Extrapolation to high-dimensional sensing:</strong> <em>Agora</em>&#x27;s internal predictor estimated next-step raw sensor vectors from the recurrent hidden state <i>h<sub>t</sub></i>. While prediction-error feedback showed the strongest positive trend in the study, we did not test high-dimensional visual inputs; we expect—and propose to test directly in Section 6—that predicting raw observations degrades rapidly as perceptual dimensionality and unpredictable background noise increase.</li></ol>
+<p>These findings do not refute the broader role of active perception, developmental genetics, or social coevolution in biological intelligence. Instead, they document what compact 2D simulations with exogenously fixed mechanics could and could not induce.</p>
+<hr>
+<h2>3. Tool Selection: Latent World Models and JEPA as a Promising Intermediate Step</h2>
+<p>A book is an extraordinary instrument for reading and transmitting human thought, yet an inefficient tool for driving a nail into a wall. Choosing the right representational architecture for physical intelligence follows the same practical logic.</p>
+<ul><li><strong>Autoregressive language models</strong> predict the next discrete token in a symbolic sequence. They excel at manipulating human-authored knowledge and code (as examined in <em>Prüfstein</em>), but lack a closed sensorimotor loop, physical persistence, and direct grounding in non-verbal reality.</li><li><strong>Generative pixel-level world models</strong> reconstruct future raw sensory frames. In realistic 3D environments, pixel-level reconstruction spends substantial capacity modeling details that are fundamentally unpredictable from the available state (background jitter, lighting flicker, fine surface texture).</li><li><strong>Joint Embedding Predictive Architectures (JEPAs)</strong>—proposed by LeCun (2022) and demonstrated on images and video via I-JEPA (Assran et al., 2023) and V-JEPA (Bardes et al., 2024)—address this bottleneck directly. Rather than reconstructing raw observations, a JEPA maps inputs into an abstract latent space via an encoder and predicts missing or future representations directly in latent space. In its base image and video forms, JEPA predicts masked latent representations without action conditioning; recent action-conditioned extensions such as <strong>V-JEPA 2-AC</strong> (Assran et al., 2025) add a predictor <i>z<sub>t+1</sub> = f(z<sub>t</sub>, a<sub>t</sub>)</i> conditioned on physical actions <i>a<sub>t</sub></i>, joining a broader family of latent world models alongside Dreamer (Hafner et al., 2023), MuZero (Schrittwieser et al., 2020), and TD-MPC2 (Hansen et al., 2024). By predicting in latent space, the encoder learns to discard unpredictable surface noise (though it may still retain predictable irrelevant features or drop hard-to-predict relevant ones) while capturing physical regularities such as object permanence, inertia, and contact dynamics. Because self-supervised latent prediction generates its own target rather than predicting fixed raw observations, JEPA requires explicit mechanisms against <em>representation collapse</em>—such as asymmetric exponential-moving-average target encoders or variance–covariance regularization (Bardes, Ponce, &amp; LeCun, 2022)—since mapping all inputs to a constant vector would otherwise trivially yield zero prediction error.</li></ul>
+<p>From the perspective of the 2026 Luminea cycle, <strong>our working thesis is that action-conditioned latent world models—with JEPA as one of the most promising current instantiations—represent a necessary intermediate step</strong> toward reality-grounded artificial intelligence. They generalize the sensorimotor efference coupling validated in <em>Sensorium</em> and the prediction-error loop explored in <em>Agora</em> to high-dimensional physical dynamics and enable low-cost internal planning before committing to an irreversible physical act.</p>
+<p>Placing JEPA in this context clarifies how it supports our research agenda and where our developmental perspective differs. LeCun&#x27;s (2022) autonomous intelligence architecture already pairs a world model with short-term memory, an immutable intrinsic cost module (alongside homeostatic reinforcement learning approaches such as Keramati &amp; Gutkin, 2014), and a trainable critic. Our conjecture is complementary: rather than specifying intrinsic costs solely through designer-configured modules, enduring open-ended intelligence requires that persistence stakes emerge from physical form and wear, and that world-model architectures themselves evolve across finite generations in changing, socially shared worlds.</p>
+<hr>
+<h2>4. A Five-Layer Conceptual Framework Driven by Friction and Internal Drive</h2>
+<p>To bridge grounded world models with open-ended, biologically inspired evolution, we propose a substrate-neutral working framework of five interacting layers, sustained across every level by a single cross-cutting rule: the interplay of <strong>friction</strong> and <strong>internal drive</strong> (Figure 1).</p>
+<div class="figure-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 565" width="960" height="565">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="frictionGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="50%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="563" rx="12" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" fill="#0f172a">Five-Layer Conceptual Framework Driven by Friction and Internal Drive</text>
+  <text x="480" y="55" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" fill="#475569">From Physical Form and Latent World Models (JEPA) to Finite Life Cycles, Changing Worlds, and Culture</text>
+  <line x1="32" y1="68" x2="928" y2="68" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="92" y="88" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11" font-weight="700" fill="#475569">2026 Luminea Cycle</text>
+  <text x="92" y="102" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" fill="#64748b">(Empirical Scope)</text>
+  <rect x="24" y="132" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="152" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Agora (null in 2D)</text>
+  <line x1="154" y1="148" x2="166" y2="148" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="114" width="572" height="68" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <rect x="166" y="114" width="8" height="68" rx="3" fill="#1e3a5f"/>
+  <rect x="184" y="125" width="72" height="20" rx="4" fill="#1e3a5f"/>
+  <text x="220" y="139" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">LAYER 5</text>
+  <text x="266" y="140" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Mutual World-Modeling, Society &amp; Culture</text>
+  <text x="184" y="164" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Synergies of imperfect agents; communication, norms vs. drives, social institutions &amp; shared memory.</text>
+  <line x1="762" y1="148" x2="745" y2="148" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,148 746,144 746,152" fill="#b45309"/>
+  <rect x="24" y="212" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="232" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Exogenous only (Agora)</text>
+  <line x1="154" y1="228" x2="166" y2="228" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="194" width="572" height="68" rx="8" fill="#ecfeff" stroke="#67e8f9" stroke-width="1.4"/>
+  <rect x="166" y="194" width="8" height="68" rx="3" fill="#155e75"/>
+  <rect x="184" y="205" width="72" height="20" rx="4" fill="#155e75"/>
+  <text x="220" y="219" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">LAYER 4</text>
+  <text x="266" y="220" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Exogenous Environmental Change &amp; Niche Construction</text>
+  <text x="184" y="244" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Independent environmental cycles (climate, seasons) coupled with agent-driven habitat modification.</text>
+  <line x1="452" y1="193" x2="452" y2="187" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,183 447.5,189 456.5,189" fill="#64748b"/>
+  <line x1="762" y1="228" x2="745" y2="228" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,228 746,224 746,232" fill="#b45309"/>
+  <rect x="24" y="292" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="312" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Chiasma &amp; Karyon</text>
+  <line x1="154" y1="308" x2="166" y2="308" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="274" width="572" height="68" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.4"/>
+  <rect x="166" y="274" width="8" height="68" rx="3" fill="#0f766e"/>
+  <rect x="184" y="285" width="72" height="20" rx="4" fill="#0f766e"/>
+  <text x="220" y="299" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">LAYER 3</text>
+  <text x="266" y="300" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Life Cycles, Developmental Blueprints &amp; Genetic Variation</text>
+  <text x="184" y="324" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Birth–learning–reproduction–teaching–death; mutation, variation &amp; meiosis create degrees of freedom.</text>
+  <line x1="452" y1="273" x2="452" y2="267" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,263 447.5,269 456.5,269" fill="#64748b"/>
+  <line x1="762" y1="308" x2="745" y2="308" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,308 746,304 746,312" fill="#b45309"/>
+  <rect x="24" y="372" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="392" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Sensorium &amp; Agora (2D)</text>
+  <line x1="154" y1="388" x2="166" y2="388" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="354" width="572" height="68" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+  <rect x="166" y="354" width="8" height="68" rx="3" fill="#047857"/>
+  <rect x="184" y="365" width="72" height="20" rx="4" fill="#047857"/>
+  <text x="220" y="379" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">LAYER 2</text>
+  <text x="266" y="380" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Latent World Models &amp; Cross-Context Learning (JEPA)</text>
+  <text x="184" y="404" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Predicts latent states zₜ₊₁ = f(zₜ, aₜ) across world &amp; internal state; transfer &amp; social transmission.</text>
+  <line x1="452" y1="353" x2="452" y2="347" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,343 447.5,349 456.5,349" fill="#64748b"/>
+  <line x1="762" y1="388" x2="745" y2="388" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,388 746,384 746,392" fill="#b45309"/>
+  <rect x="24" y="452" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="472" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Idealized in 2D</text>
+  <line x1="154" y1="468" x2="166" y2="468" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="434" width="572" height="68" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="166" y="434" width="8" height="68" rx="3" fill="#334155"/>
+  <rect x="184" y="445" width="72" height="20" rx="4" fill="#334155"/>
+  <text x="220" y="459" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">LAYER 1</text>
+  <text x="266" y="460" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Physical Form, Energy Budget &amp; Structural Wear</text>
+  <text x="184" y="484" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Substrate-general self-maintenance: finite energy, material wear, repair &amp; intrinsic persistence stakes.</text>
+  <line x1="452" y1="433" x2="452" y2="427" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,423 447.5,429 456.5,429" fill="#64748b"/>
+  <line x1="762" y1="468" x2="745" y2="468" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,468 746,464 746,472" fill="#b45309"/>
+  <rect x="762" y="114" width="174" height="388" rx="10" fill="url(#frictionGrad)"/>
+  <text x="849" y="140" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#fed7aa">PERVASIVE RULE</text>
+  <text x="849" y="165" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="15.2" font-weight="800" fill="#ffffff">FRICTION &amp; DRIVE</text>
+  <line x1="784" y1="180" x2="914" y2="180" stroke="rgba(255,255,255,0.32)" stroke-width="1"/>
+  <text x="849" y="206" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Non-equilibrium &amp;</text>
+  <text x="849" y="224" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">energy deficits</text>
+  <text x="849" y="252" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Finite life cycle:</text>
+  <text x="849" y="270" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">birth, renewal &amp; death</text>
+  <text x="849" y="298" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Wear, scarcity &amp;</text>
+  <text x="849" y="316" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">catastrophes</text>
+  <text x="849" y="344" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Parasites, rivalry</text>
+  <text x="849" y="362" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">&amp; social conflict</text>
+  <text x="849" y="390" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Prediction error &amp;</text>
+  <text x="849" y="408" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">open epistemic curiosity</text>
+  <line x1="784" y1="456" x2="914" y2="456" stroke="rgba(255,255,255,0.32)" stroke-width="1"/>
+  <text x="849" y="476" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.2" font-weight="600" fill="#fde68a">Friction + drive sustain</text>
+  <text x="849" y="491" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.2" font-weight="600" fill="#fde68a">change across all layers</text>
+  <rect x="24" y="520" width="912" height="32" rx="6" fill="#0f172a"/>
+  <text x="480" y="540" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#f8fafc">Pragmatic Epistemic Arbiter: Physical reality — causal prediction, persistence, and discovery beyond human-centric benchmarks.</text>
+</svg>
+<div class="figure-caption">Figure 1: Five-Layer Conceptual Framework Driven by Friction and Internal Drive</div></div>
+<h3>Layer 1: Physical Form, Energy Budget, and Structural Wear</h3>
+<p>Biological discourse commonly frames the base of agency as <em>body, metabolism, and vulnerability</em>. To remain substrate-neutral—applicable across physical robotics, biological organisms, and bio-hybrid systems—we define Layer 1 more generally as <strong>physical form, energy budget, and structural wear</strong>.</p>
+<p>An adaptive agent does not exist as a stateless function executed on an external host and reset costlessly between episodes. It possesses a physical form subject to finite energy throughput, mechanical or chemical wear, and irreversible failure unless actively maintained. Layer 1 is intentionally weaker and more general than strict biological autopoiesis (Maturana &amp; Varela, 1980), which requires organizationally closed self-production: Layer 1 requires <strong>active self-maintenance</strong> against degradation. As analyzed in adaptive-autonomy frameworks (Di Paolo, 2005), <strong>intrinsic valence</strong>—the objective distinction between states that sustain or threaten persistence—arises when precarious self-maintenance is coupled with <em>adaptivity</em>, that is, active self-regulation relative to the system&#x27;s own viability boundaries, without requiring an externally scripted reward scalar.</p>
+<h3>Layer 2: Latent World Models, Cross-Context Transfer, and Social Learning (The JEPA Principle)</h3>
+<p>Once an embodied system must maintain its physical form and energy budget in a complex environment, fixed reflexes prove insufficient. Layer 2 equips the agent with a compact latent world model following the action-conditioned JEPA principle: an encoder maps both <strong>exteroceptive</strong> sensory streams (external physical world) and <strong>interoceptive</strong> internal states (energy reserves, structural wear, thermal or mechanical load) into a joint latent state <i>z<sub>t</sub></i>, while a predictor estimates <i>z<sub>t+1</sub> = f(z<sub>t</sub>, a<sub>t</sub>)</i>.</p>
+<p>Combining external physics with internal bodily states in a predictive architecture is compatible with interoceptive predictive processing (Seth, 2013) and active inference (Friston, 2010), though full active inference additionally specifies preference priors and action selection via expected free energy (Friston et al., 2017). Crucially, <strong>prediction error (trial-and-error feedback) is not the only driver of learning at Layer 2</strong>. Higher intelligence also depends on <strong>cross-context transfer</strong>—linking regularities learned in one domain to solve novel problems in another—and, when coupled with Layers 3 and 5, on <strong>guided acquisition</strong> through offspring care, structured teaching, and external memory systems such as writing.</p>
+<p><em>Representation collapse</em> provides a technical mirror of our core thesis. A self-supervised system that generates its own prediction target and minimizes only internal error, without countermeasures, finds its cheapest exit by closing its eyes and mapping everything to a constant state. Measured error drops to zero while real friction persists: energy drains and structural wear advances. (This representational blindness complements the behavioral <em>dark-room problem</em> discussed in active inference, where an agent avoids sensory stimuli altogether; Friston, Thornton, &amp; Clark, 2012.) Modern methods prevent collapse effectively via regularization or asymmetric encoders (Bardes, Ponce, &amp; LeCun, 2022), yet they enforce only <em>that</em> a system discriminates, not <em>which</em> distinctions matter for its own persistence. Theoretical results show that co-trained auxiliary tasks determine which latent distinctions are preserved (Yu et al., 2025). Our hypothesis is that energy budget and structural wear can play this grounding role from within the system—provided the model must predict <em>actual</em> physical changes in energy or wear rather than merely their collapsible latent encoding. Even then, physical relevance preserves only survival-critical distinctions, constituting a specific <em>Umwelt</em> rather than a complete copy of reality.</p>
+<h3>Layer 3: Finite Life Cycles, Developmental Blueprints, and Genetic Variation</h3>
+<p>Biological evolution does not optimize an immortal network forever, nor does it directly inherit trained synaptic weights. Instead, it operates across <strong>finite life cycles—birth, development, learning, reproduction and production, teaching or transmission, and death</strong>. Our hypothesis is that finitude is not a design flaw, but a mechanism that prevents lock-in to outdated habits and forces continuous generational renewal.</p>
+<p>Across generations, a compact genome encodes <strong>developmental blueprints</strong> (the <em>genomic bottleneck</em>; Zador, 2019) shaped by the full suite of evolutionary operators—<strong>mutation, standing variation, chromosomal recombination, and selection</strong>—including interactions in which genetic background modulates how other loci are expressed. As <em>Chiasma</em> and <em>Karyon</em> demonstrated, direct subgraph splicing of evolved recurrent networks harms fitness (whereas activity alignment in <em>Sensorium</em> repaired multi-founder crossover loss), and positionally homologous diploid chromosomes with indirect morphogenesis avoid baseline splicing harm while purging partially recessive mutational load. Importantly, developmental blueprints do not rigidly regiment the resulting world model; they <strong>create structured degrees of freedom</strong> within which each newborn constructs and adapts its own latent world model during its lifetime.</p>
+<h3>Layer 4: Exogenous Environmental Change and Open-Ended Niche Construction</h3>
+<p>An evolving environment changes along two coupled axes. First, <strong>exogenous physical dynamics</strong>—day/night cycles, seasons, climate shifts, geological events, and resource fluctuations—alter living conditions independently of any agent&#x27;s actions. Second, through <strong>niche construction</strong> (Odling-Smee, Laland, &amp; Feldman, 2003), agents actively reshape their own physical habitat via tools, shelters, depleted or enriched resources, and modified terrains, causing environmental complexity to co-evolve with population capability (open-ended evolution; Stanley, Lehman, &amp; Soros, 2017).</p>
+<p>This dual dynamic directly addresses an important critique of <em>Agora</em>: our 2D simulation already included exogenous rule permutations, imposed storms, theft, and overlapping finite generations (<code>max_age = 2</code>), yet yielded a null overall verdict. <em>Agora</em> suggests that <strong>exogenously imposed friction alone in a fixed 2D geometry is insufficient</strong>; alongside low dimensionality, agent-driven niche construction was notably absent. Our working conjecture is therefore that friction becomes generative only when agents can actively reshape the physical sources of that friction (Layer 4).</p>
+<h3>Layer 5: Mutual World-Modeling, Social Structure, and Culture</h3>
+<p>When multiple imperfect agents—each bounded in perception, energy, and lifespan—share a changing physical world, predicting inanimate physics is no longer sufficient. Social interaction emerges as the <strong>exchange and synergy of imperfect actors</strong>: agents must model other predictive agents, balancing individual drives against collective rules, social structures, and cultural institutions.</p>
+<p>Communication, trust, deception detection, structured teaching, external symbolic memory (such as script and records), and cumulative cultural coordination arise at Layer 5 as grounded mechanisms for aligning, querying, and extending finite individual world models. We deliberately leave metaphysical questions outside the formal scope of this working model—acknowledging their existence without attempting to resolve them within an empirical architecture.</p>
+<h3>The Pervasive Cross-Cutting Rule: Friction Coupled with Internal Drive</h3>
+<p>We define <strong>friction</strong> operationally as <em>any persistent, costly mismatch between an agent and its physical, ecological, or social conditions</em>. Crucially, friction is <strong>not an end in itself</strong> and produces no movement in isolation; it becomes generative only in combination with <strong>internal drive</strong>—the tendency of a self-maintaining system to escape states of deficiency or unresolved uncertainty, a principle studied computationally in intrinsic motivation research (Oudeyer &amp; Kaplan, 2007; Schmidhuber, 2010):</p>
+<ul><li><strong>At Layer 1:</strong> Thermodynamic non-equilibrium, wear, energy deficit, and physical damage signals generate the basic homeostatic drive to restore integrity and secure resources.</li><li><strong>At Layer 2:</strong> Unmet predictions create cognitive friction paired with an epistemic drive—curiosity and a hunger for understanding that, unlike physiological hunger, does not necessarily vanish upon satisfaction and <strong>can grow with every answered question</strong> as new unknowns become visible. Alongside prediction error, cross-context transfer and social instruction expand what an agent can learn within a finite life.</li><li><strong>At Layer 3:</strong> Finite lifespan, mutational load, pathogens, and host–parasite coevolution (Hamilton, 1980; Bell, 1982; alongside macro-evolutionary Red-Queen dynamics, Van Valen, 1973) interact with the evolutionary drive for lineage persistence and reproduction, preventing any static genotype from remaining permanently optimal.</li><li><strong>At Layer 4:</strong> Exogenous catastrophes, shifting climates, and resource competition interact with exploratory habitat modification, preventing ecological stagnation and rewarding niche innovation.</li><li><strong>At Layer 5:</strong> Rivalry, conflicts of interest, deception, and the tension between individual drives and shared social rules interact with the drive for coordination and social standing, preventing trivial conformity and driving verification, cooperation norms, and cumulative culture.</li></ul>
+<hr>
+<h2>5. Beyond World Models: Uncertainty, Comprehension Limits, and Substrate Questions</h2>
+<h3>5.1 Self-Modeling and Aleatoric vs. Epistemic Uncertainty</h3>
+<p>A latent world model represents external dynamics and internal physical state. A further qualitative transition occurs when a system represents <strong>itself as a fallible modeler</strong>, distinguishing between <strong>aleatoric uncertainty</strong> (irreducible randomness in the environment) and <strong>epistemic uncertainty</strong> (incompleteness of its own current model). That distinction is the foundation of targeted exploration, self-criticism, and systematic inquiry.</p>
+<h3>5.2 Beyond Complete Human Comprehension: Recognizing and Using What Exceeds Us</h3>
+<p>The most difficult implication of moving beyond an anthropocentric frame is cognitive rather than technical. An intelligence that complements and surpasses human perception and reasoning will <strong>likely exceed the capacity of any individual human brain to fully inspect or comprehend from first principles</strong>. (To be sure, opacity alone is not a defining feature of general intelligence—even today, no individual human fully grasps all internal pathways of a frontier language model.)</p>
+<p>Humans remain able to <strong>recognize</strong> such intelligence through its physical and predictive consequences, to <strong>use</strong> its discoveries, and to achieve <strong>partial, mediated understanding</strong> through formal tools, instruments, and abstractions. In fact, this has long been true within human science: no individual human directly perceives quantum fields or grasps all of modern mathematics intuitively without instruments and formal aids. What cannot survive the transition to genuinely general artificial intelligence is the tacit expectation that human designers must retain complete, universal comprehension of every internal step of the systems they initiate. Because practical oversight remains partially dependent on partial understanding, this limit makes <strong>external verification procedures and empirical tests that do not presuppose complete internal comprehension</strong> all the more essential.</p>
+<h3>5.3 The Paradox of the External Initiator and Human Cognitive Bounds</h3>
+<p>Every simulation built by humans confronts the <strong>paradox of the external initiator</strong>: when human researchers specify the physics, energy equations, and evaluation metrics from outside, the simulated world inherits the conceptual boundaries of its designers. Human reasoning naturally thinks in discrete oppositions—cause versus effect, designer versus artifact, beginning versus end—whereas biological evolution operates through circular causality in which physical laws, energy gradients, and friction sustain self-organizing systems that generate their own internal goals. We therefore acknowledge that our own thinking is bounded by our evolutionary <em>Umwelt</em>. This simple recognition explains why intelligence capable of complementing and surpassing human limits must ultimately be anchored in physical reality rather than enclosed within hand-specified rules or human text alone.</p>
+<h3>5.4 The Open Question of Substrate</h3>
+<p>Beyond these specific 2D simulations, this research program touches a fundamental perspective: whether adaptive intelligence remains permanently confined to conventional data-center hardware, or in the long term adopts the energy efficiency, self-repair, and living embodiment of biological or bio-hybrid substrates—a question at the intersection of embodied AI, developmental biology, and active inference (Bongard &amp; Levin, 2021), in which artificial systems become conceivable not as detached machines, but as part of a shared living world.</p>
+<hr>
+<h2>6. Research Agenda and Open Invitation</h2>
+<p>While our 2026 empirical cycle included a clear refutation of direct neural subgraph splicing (<em>Chiasma</em>) and used modest cloud compute (~26 A100 GPU-hours across <em>Karyon</em> and <em>Agora</em>), we attribute its broader null findings on multi-pillar synergy primarily to the bounds of compact 2D arenas rather than a settled verdict on the five-layer framework. To ensure that this framework remains <strong>strictly falsifiable</strong> rather than immunized against evidence, we state its overarching refutation condition explicitly: <strong>the framework would be undermined if an embodied agent equipped with a latent world model—but without structural wear, generational turnover, and niche construction—matched or outperformed the full multi-layer system on adaptation to novel regimes.</strong></p>
+<p>Specifically, we propose four falsifiable next-step experiments for research groups equipped with larger GPU clusters and physically realistic 3D or robotic environments:</p>
+<ol><li><strong>Latent World Models vs. Raw-Sensor Prediction in 3D Physics (Layer 2):</strong> Using GPU-accelerated 3D rigid-body physics (e.g., MuJoCo MJX) with articulated bodies, occlusion, and surface noise, compare (a) reactive controllers, (b) raw-sensor forward predictors (as in <em>Agora</em>), and (c) compact action-conditioned JEPA predictors under matched parameter and compute budgets. <em>Falsification condition:</em> The hypothesis is refuted if raw-sensor prediction matches or exceeds JEPA-style latent prediction as perceptual dimensionality and unpredictable background noise increase.</li><li><strong>Interoceptive Coupling and Collapse Grounding Under Structural Wear (Layer 1 × Layer 2):</strong> Introduce genuine structural wear, localized actuator degradation, and finite energy reserves into 3D embodied agents. Under the <strong>same persistence/energy reward signal</strong> in both arms—with the purely exteroceptive arm receiving the energy signal solely as a reward scalar and <em>not</em> as a sensory input—compare joint exteroceptive–interoceptive latent world models against purely exteroceptive world models under novel physical damage (e.g., an impaired joint or altered surface friction). <em>Falsification conditions:</em> Layer 1–2 coupling is refuted if purely exteroceptive models recover from unseen physical damage equally fast or faster; the collapse-grounding hypothesis is refuted if a model grounded by predicting actual physical energy and wear changes does not preserve survival-relevant distinctions better than a purely regularized model.</li><li><strong>Finite Life Cycles and Developmental Recombination Over World-Model Architectures (Layer 2 × Layer 3):</strong> Apply positionally homologous diploid genomes (as validated in <em>Karyon</em>) to the <em>developmental hyperparameters</em> (encoder topology, sensory placement, plasticity rates, and interoceptive weighting) of agents that train a compact JEPA world model during their lifetime across shifting 3D morphology or physics—separating two comparisons: (a) immortal continuously fine-tuned agents vs. finite-lifespan clonal agents, and (b) finite-lifespan clonal agents vs. finite-lifespan meiotic diploid agents. Unlike load-free 2D <em>Karyon</em>, we hypothesize that combinatorial 3D morphological and physical shifts create higher-dimensional epistasis where recombination of developmental priors adds value. <em>Falsification conditions:</em> Finite life cycles add no value if immortal agents adapt equally well without catastrophic lock-in; meiotic recombination adds no value if finite clonal lines match diploid meiosis across 3D morphological shifts.</li><li><strong>Exogenous Change and Constructible 3D Niches in Multi-Agent Populations (Layer 4 × Layer 5):</strong> Place populations of world-modeling agents in a 3D arena combining exogenous environmental cycles with movable obstacles, shared tools, asymmetric resources, and persistent wear. In a <strong>2×2 factorial design</strong>, compare modifiable versus fixed arenas alongside multi-agent groups with signaling and observational learning enabled versus disabled. <em>Falsification conditions:</em> The Layer 4 hypothesis is refuted if populations in modifiable arenas do not develop higher adaptability than those in fixed arenas under matched exogenous friction; the Layer 5 hypothesis is refuted if groups with active signaling and observational learning fail to outperform matched groups without them even on tasks requiring coordination.</li></ol>
+<p>All codebases, raw holdout datasets, verification scripts, and the cryptographic preregistrations of the three preregistered studies from the 2026 Luminea Research cycle remain permanently archived under open licenses (Apache-2.0 / CC-BY-4.0) via GitHub and CERN/Zenodo. We invite independent researchers and larger laboratories to test, refine, or falsify the framework proposed here.</p>
+<hr>
+<h2>References</h2>
+<ul><li>Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., &amp; Ballas, N. (2023). Self-supervised learning from images with a Joint-Embedding Predictive Architecture. <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, 15619–15629.</li><li>Assran, M., Bardes, A., Fan, D., Garrido, Q., Howes, R., Komeili, M., Muckley, M., Rizvi, A., Roberts, C., Sinha, K., Zholus, A., Arnaud, S., Gejji, A., Martin, A., Hogan, F. R., Dugas, D., Bojanowski, P., Khalidov, V., Labatut, P., Massa, F., Szafraniec, M., Krishnakumar, K., Li, Y., Ma, X., Chandar, S., Meier, F., LeCun, Y., Rabbat, M., &amp; Ballas, N. (2025). V-JEPA 2: Self-supervised video models enable understanding, prediction and planning. <em>arXiv preprint arXiv:2506.09985</em>.</li><li>Bardes, A., Ponce, J., &amp; LeCun, Y. (2022). VICReg: Variance-invariance-covariance regularization for self-supervised learning. <em>International Conference on Learning Representations (ICLR)</em>.</li><li>Bardes, A., Garrido, Q., Ponce, J., Chen, X., Rabbat, M., LeCun, Y., Assran, M., &amp; Ballas, N. (2024). Revisiting feature prediction for learning visual representations from video. <em>Transactions on Machine Learning Research (TMLR)</em>.</li><li>Bell, G. (1982). <em>The Masterpiece of Nature: The Evolution and Genetics of Sexuality</em>. Berkeley: University of California Press.</li><li>Bongard, J., &amp; Levin, M. (2021). Living things are not (20th century) machines: Updating mechanism metaphors in light of the modern science of machine behavior. <em>Frontiers in Ecology and Evolution</em>, 9, 650726.</li><li>Di Paolo, E. A. (2005). Autopoiesis, adaptivity, teleology, agency. <em>Phenomenology and the Cognitive Sciences</em>, 4(4), 429–452.</li><li>Friston, K. (2010). The free-energy principle: A unified brain theory? <em>Nature Reviews Neuroscience</em>, 11(2), 127–138.</li><li>Friston, K., Thornton, C., &amp; Clark, A. (2012). Free-energy minimization and the dark-room problem. <em>Frontiers in Psychology</em>, 3, 130.</li><li>Friston, K., FitzGerald, T., Rigoli, F., Schwartenbeck, P., &amp; Pezzulo, G. (2017). Active inference: A process theory. <em>Neural Computation</em>, 29(1), 1–49.</li><li>Hafner, D., Pasukonis, J., Ba, J., &amp; Lillicrap, T. (2023). Mastering diverse domains through world models (DreamerV3). <em>arXiv preprint arXiv:2301.04104</em>.</li><li>Hamilton, W. D. (1980). Sex versus non-sex versus parasite. <em>Oikos</em>, 35(2), 282–290.</li><li>Hansen, N., Su, H., &amp; Wang, X. (2024). TD-MPC2: Scalable, robust world models for continuous control. <em>International Conference on Learning Representations (ICLR)</em>.</li><li>Keramati, M., &amp; Gutkin, B. (2014). Homeostatic reinforcement learning for integrating reward collection and physiological stability. <em>eLife</em>, 3, e04811.</li><li>LeCun, Y. (2022). A path towards autonomous machine intelligence (Version 0.9.2). <em>OpenReview Preprint</em>.</li><li>Maturana, H. R., &amp; Varela, F. J. (1980). <em>Autopoiesis and Cognition: The Realization of the Living</em>. Dordrecht: D. Reidel Publishing.</li><li>Odling-Smee, F. J., Laland, K. N., &amp; Feldman, M. W. (2003). <em>Niche Construction: The Neglected Process in Evolution</em>. Princeton: Princeton University Press.</li><li>Oudeyer, P.-Y., &amp; Kaplan, F. (2007). What is intrinsic motivation? A typology of computational approaches. <em>Frontiers in Neurorobotics</em>, 1, 6.</li><li>Schmidhuber, J. (2010). Formal theory of creativity, fun, and intrinsic motivation (1990–2010). <em>IEEE Transactions on Autonomous Mental Development</em>, 2(3), 230–247.</li><li>Schrittwieser, J., Antonoglou, I., Hubert, T., Simonyan, K., Sifre, L., Schmitt, S., Guez, A., Lockhart, E., Hassabis, D., Graepel, T., Lillicrap, T., &amp; Silver, D. (2020). Mastering Atari, Go, chess and shogi by planning with a learned model (MuZero). <em>Nature</em>, 588(7839), 604–609.</li><li>Schweizer, M. (2026a). <em>Two-Stage Residual Fitting Across Language Models and Reusable Code Tools for Symbolic Law Discovery: An Exploratory Benchmark and Methodological Audit (Prüfstein)</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.24832775</code></li><li>Schweizer, M. (2026b). <em>Sensorium: Sensorimotor Efference Coupling, Activity-Aligned Neural Recombination, Receiver Signal Filtering, and Valence-Reversal Adaptation Under Individual Sensory Distortion</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.24982881</code></li><li>Schweizer, M. (2026c). <em>Chiasma: Subgraph Recombination, Clonal Interference, and Irreversible Mutational Load in Variable-Topology Recurrent Neural Agents</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25014818</code></li><li>Schweizer, M. (2026d). <em>Karyon: Diploid Developmental Genetics, Emergent Functional Dominance, and Meiotic Recombination in Evolving Recurrent Neural Controllers</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25094649</code></li><li>Schweizer, M. (2026e). <em>Agora: Diploid Developmental Genetics, Active Perception, Prediction-Gated Plasticity, and Social Coevolution in Multi-Agent Recurrent Neural Populations</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25501976</code></li><li>Seth, A. K. (2013). Interoceptive inference, emotion, and the embodied self. <em>Trends in Cognitive Sciences</em>, 17(11), 565–573.</li><li>Stanley, K. O., Lehman, J., &amp; Soros, L. (2017). Open-endedness: The last grand challenge you&#x27;ve never heard of. <em>O&#x27;Reilly Radar</em>.</li><li>Van Valen, L. (1973). A new evolutionary law. <em>Evolutionary Theory</em>, 1, 1–30.</li><li>von Uexküll, J. (1909). <em>Umwelt und Innenwelt der Tiere</em>. Berlin: Julius Springer.</li><li>Yu, J., Chen, S., Liu, M., Horiuchi, N., Braverman, V., Xu, Z., Haramati, D., &amp; Balestriero, R. (2025). Why and how auxiliary tasks improve JEPA representations. <em>arXiv preprint arXiv:2509.12249</em>.</li><li>Zador, A. M. (2019). A critique of pure learning and what artificial neural networks can learn from animal brains. <em>Nature Communications</em>, 10, 3770.</li></ul>
+  </article>
+</body>
+</html>

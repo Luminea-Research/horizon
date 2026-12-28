@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weltmodelle genügen nicht: Reibung, Gestalt und Entwicklungs-Evolution jenseits des anthropozentrischen Rahmens</title>
+  <style>
+  :root {
+    --ink: #111827;
+    --muted: #4b5563;
+    --accent: #0f766e;
+    --border: #d1d5db;
+    --bg-code: #f8fafc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 36px 24px 64px;
+    background: #f3f4f6;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Microsoft YaHei", "PingFang SC", serif;
+    line-height: 1.64;
+    font-size: 15.5px;
+  }
+  .paper {
+    max-width: 1040px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 48px 56px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+  }
+  h1 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 22.5px;
+    line-height: 1.30;
+    margin: 0 0 12px;
+    color: #0f172a;
+  }
+  h2 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    margin: 28px 0 10px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #e2e8f0;
+    color: #0f172a;
+  }
+  h3 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 15.5px;
+    margin: 20px 0 8px;
+    color: #1e293b;
+  }
+  h4 {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    margin: 15px 0 6px;
+    color: #334155;
+  }
+  p { margin: 9px 0; text-align: justify; }
+  ul, ol { margin: 9px 0 13px 24px; padding: 0; }
+  li { margin: 5px 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+  code {
+    font-family: Consolas, "Cascadia Mono", Menlo, monospace;
+    font-size: 0.87em;
+    background: #f1f5f9;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--bg-code);
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 12px 15px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.48;
+  }
+  pre code { background: transparent; padding: 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12.0px;
+    line-height: 1.42;
+  }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; break-inside: avoid; }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+  th {
+    background: #f1f5f9;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  tr:nth-child(even) td { background: #fafafa; }
+  .math-display {
+    text-align: center;
+    margin: 13px 0;
+    font-size: 15px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .figure-box {
+    margin: 20px 0;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .figure-box svg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+  .figure-caption {
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+    text-align: left;
+    line-height: 1.45;
+  }
+  .print-banner {
+    max-width: 1040px;
+    margin: 0 auto 12px;
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+  }
+  @media print {
+    @page { size: A4; margin: 14mm 13mm; }
+    body { background: #ffffff; padding: 0; font-size: 9.8pt; line-height: 1.52; }
+    .paper { box-shadow: none; border: none; padding: 0; max-width: 100%; }
+    .print-banner { display: none; }
+    h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+    pre, .figure-box, .math-display { page-break-inside: avoid; break-inside: avoid; }
+    table { page-break-inside: auto; break-inside: auto; font-size: 8.1pt; }
+  }
+</style>
+</head>
+<body>
+  <div class="print-banner"><span>Luminea Research · Project Horizon — Conceptual Position Paper &amp; Research Agenda (2026)</span><span>Print / Save as PDF ready (Zero external CDN)</span></div>
+  <article class="paper">
+<h1>Weltmodelle genügen nicht: Reibung, Gestalt und Entwicklungs-Evolution jenseits des anthropozentrischen Rahmens</h1>
+<p><strong>Ein konzeptionelles Positionspapier und eine Forschungsagenda aus dem empirischen Luminea-Zyklus 2026</strong></p>
+<p><strong>Autor:</strong> Martin Schweizer<br> <strong>Institution:</strong> Luminea Research — Unabhängige KI-Forschung, München<br> <strong>Datum:</strong> 28. Dezember 2026<br> <strong>Dokumenttyp:</strong> Konzeptionelles Positionspapier &amp; Forschungsagenda (<code>v1.0.0</code>)<br> <strong>Lizenz:</strong> Text &amp; Abbildungen CC-BY-4.0 · Begleitcode Apache-2.0<br> <strong>Repository:</strong> https://github.com/Luminea-Research/horizon</p>
+<hr>
+<h2>Zusammenfassung</h2>
+<p>Künstliche Intelligenz wird heute überwiegend nach einem anthropozentrischen Maßstab gestaltet, entwickelt und gemessen: wie gut ein System menschliche Sprache nachbildet, von Menschen formulierte Prüfungen besteht oder menschlichen Bewertungen entspricht. Da große Sprachmodelle (LLMs) auf Texten operieren — einem komprimierten kulturellen Abbild menschlicher Wahrnehmung — bleiben sie strukturell innerhalb des menschlichen Denkhorizonts verankert. <em>Joint Embedding Predictive Architectures</em> (JEPA), insbesondere neuere handlungsabhängige Erweiterungen wie V-JEPA 2-AC, bilden einen aussichtsreichen Zwischenschritt innerhalb der breiteren Klasse latenter Weltmodelle, indem sie Vorhersage von sprachlichen Zeichen oder verrauschten Rohpixeln in einen abstrakten latenten Zustandsraum physikalischer Umgebungen verlagern. Aufbauend auf den empirischen Befunden und Grenzerfahrungen fünf offener Studien des Luminea-Forschungszyklus 2026 (<em>Prüfstein</em>, <em>Sensorium</em>, <em>Chiasma</em>, <em>Karyon</em> und <em>Agora</em> — drei davon kryptografisch präregistriert) argumentiert dieses Positionspapier, dass latente Weltmodelle allein noch keine offene, evolutionär lernfähige Intelligenz hervorbringen. Wir skizzieren ein substratneutrales Fünf-Schichten-Arbeitsmodell — bestehend aus (1) Gestalt, Energiehaushalt und Verschleiß, (2) latenten, handlungs- und körperbezogenen Weltmodellen im Verbund mit Transferlernen und sozialer Weitergabe, (3) endlichen Lebenszyklen, Entwicklungsbauplänen und genetischer Variation, (4) exogenem Umweltwandel und offener Nischenkonstruktion sowie (5) gegenseitiger Weltmodellierung, Gesellschaft und Kultur —, angetrieben über alle Schichten hinweg durch das Zusammenspiel von <strong>Reibung</strong> und <strong>innerem Antrieb</strong>. Abschließend erörtern wir, warum echte allgemeine Intelligenz das vollständige menschliche Verständnis voraussichtlich übersteigt, diskutieren die offene Substratfrage und formulieren vier falsifizierbare Folgeexperimente als Einladung an Forschungsgruppen mit größeren Rechen- und 3D-Verkörperungskapazitäten.</p>
+<hr>
+<h2>1. Einleitung: Jenseits des menschlichen Spiegels</h2>
+<p>Die meisten gängigen Vorstellungen von „allgemeiner künstlicher Intelligenz“ (AGI) sind stillschweigend anthropozentrisch. Systeme werden um menschliche Textkorpora herum gestaltet, über menschliche Präferenzurteile trainiert und an Benchmarks gemessen, die aus menschlichen Bildungs- und Arbeitsabläufen stammen. Für praktische Werkzeuge ist dieser Ansatz ausgesprochen leistungsfähig; als Leitbild für allgemeine Intelligenz setzt er jedoch eine enge strukturelle Grenze. Ein Modell, das ausschließlich aus menschlicher Dokumentation entsteht, verarbeitet ein abgeleitetes Abbild der Welt — gefiltert durch menschliche Sinnesorgane, menschliche Sprache und menschliche Denkkategorien.</p>
+<p>Der Biologe Jakob von Uexküll (1909) prägte den Begriff der <em>Umwelt</em> für jene artspezifische Wahrnehmungs- und Handlungswelt, die ein Organismus durch seine Sensorik und Aktorik aktiv konstituiert. Auch das menschliche Denken ist eine solche evolvierte biologische <em>Umwelt</em>, geformt durch irdische Physik auf mittleren Raum- und Zeitskalen, lineare Ursache-Wirkung-Erzählungen und das Überleben in sozialen Gruppen. Intelligenz ausschließlich danach zu beurteilen, wie genau ein System menschliche Aufgaben löst, verwechselt <strong>Menschenähnlichkeit</strong> mit <strong>allgemeiner Intelligenz</strong>.</p>
+<p>Ein weiter gefasstes wissenschaftliches Ziel besteht weder darin, den Menschen zu ersetzen noch ihn lediglich nachzuahmen, sondern die Prinzipien zu verstehen, durch die ein adaptives System eine Perspektive auf die Realität entwickelt, die unsere eigene Wahrnehmung, unser Denken und unsere Dokumentation <strong>ergänzt und übertrifft</strong>. Zwar konstituiert auch ein verkörperter künstlicher Akteur weiterhin eine eigene <em>Umwelt</em> statt eines absoluten „Blicks von nirgendwo“ — doch das Verlassen des spezifisch <em>menschlichen</em> Sprach- und Sinnesrahmens eröffnet Freiheitsgrade, die textbasierten Modellen verschlossen bleiben.</p>
+<p>Soll ein System diesen menschlichen Spiegel überschreiten, kann menschliche Zustimmung nicht seine alleinige epistemische Prüfinstanz bleiben (strikt getrennt von gesellschaftlicher Aufsicht und Sicherheitskontrolle, die menschliche Verantwortung bleiben). Wir behaupten nicht, zu wissen, ob die physikalische Realität die <em>einzige</em> denkbare nicht-anthropozentrische Prüfinstanz ist — es mag Instanzen geben, die sich heutigem menschlichem Verständnis entziehen. Als pragmatische, prüfbare Annahme innerhalb dieses Arbeitsmodells bietet jedoch die <strong>physikalische Realität selbst</strong> einen gangbaren Maßstab: kausale Vorhersagekraft bei ungesehenen Eingriffen, physisches Bestehen unter realem Widerstand sowie das Entdecken von Zusammenhängen, die unabhängig davon gelten, ob ein Mensch jemals auf die Idee gekommen wäre, danach zu fragen.</p>
+<hr>
+<h2>2. Empirische Ausgangslage: Lehren und Grenzen des Luminea-Zyklus 2026</h2>
+<p>Konzeptionelle Entwürfe in der KI-Forschung gewinnen an Schärfe, wenn sie durch reale empirische Grenzen diszipliniert werden. Im Jahr 2026 führte Luminea Research fünf offene, reproduzierbare Studien durch — einen explorativen kontaminationsfreien Benchmark zur symbolischen Gesetzesentdeckung (<em>Prüfstein</em>), eine mehrstufige verkörperte Simulation (<em>Sensorium</em>) sowie drei kryptografisch präregistrierte Evolutionsstudien mit ungesehenen Holdout-Welten und vorab festgelegten Wahrheitstabellen (<em>Chiasma</em>, <em>Karyon</em> und <em>Agora</em>). Tabelle 1 fasst die wichtigsten Befunde und die erkannten Grenzen zusammen.</p>
+<table><thead><tr><th>Studie (2026)</th><th>Concept DOI</th><th>Geprüfter Kernmechanismus</th><th>Bestätigte / positive Befunde</th><th>Empirische Grenzen &amp; Negativbefunde</th></tr></thead><tbody><tr><td><strong>Prüfstein</strong> <em>(explorativ)</em></td><td><code>10.5281/zenodo.24832775</code></td><td>Aktive Nahbereichsmessung &amp; 1.000-Punkte-Fernbereichsprüfung über 4 LLM-Familien (<i>N = 52</i> Blind-Gesetze)</td><td>Kontaminationsfreie Fernbereichsprüfung trennt echte Gesetzesfindung klar von Polynomanpassung (0/21 OLS-Lösungen)</td><td>Zweistufige Residuen-Pipeline über zwei Anbieter (32,7 %) schlägt Solo-Neustarts nicht signifikant (25,0 %, <i>p = 0,219</i>); vorzeitige Budgeterschöpfung verzerrt sekundäre Abfrage-Metriken</td></tr><tr><td><strong>Sensorium</strong> <em>(offen, mehrstufig)</em></td><td><code>10.5281/zenodo.24982881</code></td><td>Efferenzgekoppelte Steuerung, aktivitätsbasierte Rekombination &amp; Signalfilterung (<i>k = 30</i> Welten je Test)</td><td>Aktive Bewegung schlägt entkoppelte Eigenmotorik (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 1,86× 10<sup>-8</sup></i>), während ein passiver Zwilling mit korrekter Efferenzkopie statistisch äquivalent war (0,400 vs. 0,441); Aktivitätsabgleich behebt Kreuzungsverluste getrennter Gründer; Vorab-Signalfilterung steigert den Ertrag bei 58 % Täuschung (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 0,0201</i>)</td><td>Zwei-Eltern-Rekombination bleibt bis zu fünffacher Pathogen-Virulenz gleichauf mit klonaler Mutation (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 1,0</i>); additive Regelkopplung wirkt sub-additiv</td></tr><tr><td><strong>Chiasma</strong> <em>(präregistriert)</em></td><td><code>10.5281/zenodo.25014818</code></td><td>Spektraler Fiedler-Teilgraphenschnitt auf direkt kodierten rekurrenten Netzen (17 Arme, <i>k = 50</i>, <i>G = 3.000</i>)</td><td>Homologe 50:50-Gewichtsmittelung überholt den diskreten Schnitt bis <i>G = 3.000</i> (<i>p<sub><span style="font-style:normal">Holm</span></sub> = 0,0027</i>), übertrifft jedoch klonale Evolution nicht (<i>p = 0,141</i>)</td><td>Hauptthese in Gegenrichtung widerlegt (Zeile 5): Direkter Teilgraphenschnitt schadet bereits in glatten Habitaten (<i>-0,0924</i>) und komprimiert die Netztopologie</td></tr><tr><td><strong>Karyon</strong> <em>(präregistriert)</em></td><td><code>10.5281/zenodo.25094649</code></td><td>Diploide Chromosomen (<code>2n</code>, 64 Loci) &amp; indirekte Rezeptor-Ligand-Morphogenese (16 Arme, <i>k = 100</i>, <i>G = 5.760</i>; 9,44 Mrd. Lebensläufe)</td><td>Regime-spezifischer Vorteil bestätigt (Zeile 2): kein signifikanter statischer Schaden in E0 (grenzwertiger Wilcoxon-TOST <i>p = 0,046</i>, <i>t</i>-TOST <i>p = 0,074</i>); Meiose reinigt partiell rezessive Last (+0,1269, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 2,90× 10<sup>-7</sup></i>, <i>k<sub><span style="font-style:normal">min</span></sub> = 0,00</i> in 100/100 Welten); Chromosomenkopplung schlägt freies Mischen</td><td>Ohne Defektlast übertrifft obligate Meiose klonale Linien in E1/E2 nicht (nominal negativer Trend in E1, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 0,0504</i>); haploide Klone führen bei gleicher pro-Allel-Rate; 2:1-Übertragungskosten drücken einen elterngesteuerten Sex-Modifier auf 0,14 %</td></tr><tr><td><strong>Agora</strong> <em>(präregistriert)</em></td><td><code>10.5281/zenodo.25501976</code></td><td>Verbindung aus diploider Entwicklung, 120°-Blick, interozeptivem Vorhersagefehler, 3-Faktor-Oja-Plastizität, überlappenden Generationen &amp; sozialer Koevolution (11 Arme, <i>k = 100</i>, <i>G = 4.800</i>; 2,70 Mrd. Lebensläufe)</td><td>Spontanes synchrones Miternten (Nebenprodukt-Mutualismus: <i>+5,74</i> bis <i>+8,72</i> Netto-Ernten/Gruppe/Episode über Zufall); positiver Vorhersagefehler-Trend (<i>p<sub><span style="font-style:normal">raw</span></sub> = 0,00481</i>, <i>p<sub><span style="font-style:normal">Holm</span></sub> = 0,0289 &gt; 0,025</i>)</td><td>Offizielles Urteil Zeile 5 (<code>INCONCLUSIVE_NULL</code>): 0/6 Bestätigungssäulen Holm-signifikant; Transfer in die Einzelaufgabe kehrt sich um (<i>d<sub>z</sub> = -1,410</i>); soziale Meiose liegt im Mittel (<i>-0,0207</i>, Median <i>-0,0023</i>) wegen 7 klonaler Ausreißer-Welten hinter Apomixis; Kommunikation (<i>S5</i>) und soziales Lernen (<i>S7</i>) evolvieren nicht</td></tr></tbody></table>
+<p>Drei übergeordnete Lehren lassen sich aus diesem Zyklus ziehen:</p>
+<ol><li><strong>Direkter Teilgraphenschnitt schadet evolvierten rekurrenten Netzen; indirekte Entwicklung beseitigt den statischen Spleißschaden, erzeugt allein aber noch keinen ökologischen Bedarf für Sexualität.</strong> Der Übergang vom direkten Netzschnitt (<em>Chiasma</em>) zu positionshomologen diploiden Chromosomen mit indirekter Morphogenese (<em>Karyon</em>) vermied signifikanten statischen Schaden und reproduzierte zuverlässig die meiotische Lastreinigung (während ein Aktivitätsabgleich in <em>Sensorium</em> bereits Kreuzungsverluste getrennter Gründer behob). In statischen oder regelmäßig wechselnden 2D-Aufgaben ohne Defektlast blieb klonale Vererbung jedoch ebenbürtig oder überlegen.</li><li><strong>Exogen vorgegebene 2D-Arenen zeigen eine flache Leistungsdecke.</strong> In <em>Agora</em> wurden Ressourcenregeln alle 160 Generationen neu gemischt, und Stürme, Diebstahl sowie Red-Queen-Dynamiken waren eingebaut — dennoch landeten alle Arme bei einer ähnlichen negativen Nettoenergie (<i>-0,08</i> bis <i>-0,11</i>), wobei das volle soziale System (<i>-0,0993</i>) mit der statischen Solo-Kontrolle (<i>-0,0989</i>) gleichauf lag und klonale Apomixis im Mittel nur durch 7 Ausreißer-Welten führte. Aktiver Blick, rekurrente Plastizität und Signalkanäle erzielten in dieser niedrigdimensionalen 2D-Welt keinen messbaren Selektionsvorteil.</li><li><strong>Erwartung für hochdimensionale Wahrnehmung:</strong> Das interne Vorwärtsmodell in <em>Agora</em> schätzte den nächsten rohen Sensorvektor aus dem rekurrenten Zustand <i>h<sub>t</sub></i>. Zwar lieferte die Rückkopplung des Vorhersagefehlers den stärksten positiven Trend der Studie, doch haben wir hochdimensionale visuelle Eingaben nicht getestet; wir erwarten — und schlagen in Abschnitt 6 einen direkten Test vor —, dass Vorhersage im rohen Sensorraum stark abfällt, sobald Wahrnehmungsdimension und unvorhersehbares Hintergrundrauschen steigen.</li></ol>
+<p>Diese Befunde widerlegen nicht die grundsätzliche Rolle von aktiver Wahrnehmung, Entwicklungsgenetik oder sozialer Koevolution. Sie dokumentieren vielmehr, was kompakte 2D-Simulationen mit von außen festgeschriebenen Mechaniken auslösen können — und was nicht.</p>
+<hr>
+<h2>3. Werkzeugwahl: Latente Weltmodelle und JEPA als aussichtsreicher Zwischenschritt</h2>
+<p>Ein Buch ist ein herausragendes Werkzeug zum Lesen und Weitergeben menschlicher Gedanken — aber kein effizientes Werkzeug, um einen Nagel in eine Wand zu schlagen. Für die Wahl der grundlegenden Repräsentationsarchitektur in der KI gilt eine ähnliche praktische Logik.</p>
+<ul><li><strong>Autoregressive Sprachmodelle</strong> sagen das nächste diskrete Zeichen in einer Wortfolge vorher. Sie sind hervorragend geeignet für menschlich verfasste Texte und Programmcode (wie in <em>Prüfstein</em> untersucht), besitzen jedoch keinen geschlossenen sensomotorischen Regelkreis, keine physische Beständigkeit und keinen unmittelbaren Zugang zur nicht-sprachlichen Wirklichkeit.</li><li><strong>Generative Pixel-Weltmodelle</strong> rekonstruieren künftige rohe Bild- oder Sensorrahmen. In realitätsnahen 3D-Umgebungen verbraucht die Pixel-Rekonstruktion erhebliche Kapazität für Details, die aus dem verfügbaren Zustand heraus grundsätzlich unvorhersehbar sind (Hintergrundbewegung, Lichtflackern, feines Oberflächenrauschen).</li><li><strong><em>Joint Embedding Predictive Architectures</em> (JEPA)</strong> — von LeCun (2022) vorgeschlagen und im Bild- und Videobereich als I-JEPA (Assran et al., 2023) sowie V-JEPA (Bardes et al., 2024) demonstriert — setzen genau an diesem Engpass an. Statt Rohdaten zu rekonstruieren, bildet ein Encoder Eingaben in einen abstrakten latenten Raum ab und sagt fehlende oder künftige Repräsentationen direkt im latenten Raum vorher. In ihren Grundformen arbeiten I-JEPA und V-JEPA ohne Handlungsbedingung; neuere handlungsabhängige Erweiterungen wie <strong>V-JEPA 2-AC</strong> (Assran et al., 2025) ergänzen einen Prädiktor <i>z<sub>t+1</sub> = f(z<sub>t</sub>, a<sub>t</sub>)</i> für physische Aktionen <i>a<sub>t</sub></i> und reihen sich damit in eine breitere Familie latenter Weltmodelle neben Dreamer (Hafner et al., 2023), MuZero (Schrittwieser et al., 2020) und TD-MPC2 (Hansen et al., 2024) ein. Durch die Vorhersage im latenten Raum verwirft der Encoder tendenziell schwer Vorhersagbares (wobei vorhersagbare irrelevante Details teils erhalten bleiben und schwer vorhersagbare relevante verloren gehen können) und erfasst physikalische Regelmäßigkeiten wie Objektpermanenz, Trägheit und Kontaktdynamik. Da selbstüberwachte latente Vorhersage ihr Ziel selbst erzeugt statt feste Rohdaten vorherzusagen, erfordert JEPA gezielte Mechanismen gegen <em>Representation Collapse</em> — etwa asymmetrische Ziel-Encoder per gleitendem Durchschnitt oder Varianz-Kovarianz-Regularisierung (Bardes, Ponce &amp; LeCun, 2022) —, weil eine konstante Abbildung sonst trivialen Vorhersagefehler null ergäbe.</li></ul>
+<p>Aus Sicht des Luminea-Zyklus 2026 lautet <strong>unsere Arbeitsthese, dass handlungsabhängige latente Weltmodelle — mit JEPA als einer der aussichtsreichsten aktuellen Ausprägungen — einen notwendigen Zwischenschritt</strong> hin zu realitätsgeerdeter künstlicher Intelligenz bilden. Sie verallgemeinern die in <em>Sensorium</em> belegte Efferenzkopplung und den in <em>Agora</em> untersuchten Vorhersagefehler auf hochdimensionale physikalische Dynamiken und ermöglichen inneres Probehandeln vor einer irreversiblen Aktion.</p>
+<p>Diese Einordnung verdeutlicht, wie JEPA unsere Forschungsagenda trägt und worin sich unser entwicklungsorientierter Ansatz unterscheidet. LeCuns (2022) Architektur für autonome Maschinenintelligenz verbindet das Weltmodell bereits mit einem Kurzzeitgedächtnis, einem unveränderlichen Modul für intrinsische Kosten (ähnlich wie homöostatisches Reinforcement Learning bei Keramati &amp; Gutkin, 2014) und einem lernfähigen Kritiker. Unser Vorschlag setzt ergänzend an: Anstatt intrinsische Kosten allein über vom Konstrukteur konfigurierte Module vorzugeben, sollten Existenzrelevanz aus physischer Gestalt und Verschleiß hervorgehen und Weltmodell-Architekturen selbst über endliche Generationen in sich wandelnden, sozial geteilten Umwelten evolvieren.</p>
+<hr>
+<h2>4. Ein Fünf-Schichten-Arbeitsmodell im Zusammenspiel von Reibung und Antrieb</h2>
+<p>Um physikalisch geerdete Weltmodelle mit offener, biologisch inspirierter Evolution zu verbinden, schlagen wir ein substratneutrales Arbeitsmodell aus fünf ineinandergreifenden Schichten vor, das auf jeder Ebene vom Zusammenspiel aus <strong>Reibung</strong> und <strong>innerem Antrieb</strong> getragen wird (Abbildung 1).</p>
+<div class="figure-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 565" width="960" height="565">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="frictionGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="50%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="563" rx="12" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" fill="#0f172a">Fünf-Schichten-Arbeitsmodell im Zusammenspiel von Reibung und Antrieb</text>
+  <text x="480" y="55" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" fill="#475569">Von Gestalt und latenten Weltmodellen (JEPA) zu Lebenszyklen, sich wandelnden Umwelten und Kultur</text>
+  <line x1="32" y1="68" x2="928" y2="68" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="92" y="88" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11" font-weight="700" fill="#475569">Luminea-Zyklus 2026</text>
+  <text x="92" y="102" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" fill="#64748b">(Empirischer Bereich)</text>
+  <rect x="24" y="132" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="152" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Agora (Null in 2D)</text>
+  <line x1="154" y1="148" x2="166" y2="148" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="114" width="572" height="68" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <rect x="166" y="114" width="8" height="68" rx="3" fill="#1e3a5f"/>
+  <rect x="184" y="125" width="72" height="20" rx="4" fill="#1e3a5f"/>
+  <text x="220" y="139" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">SCHICHT 5</text>
+  <text x="266" y="140" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Gegenseitige Weltmodellierung, Gesellschaft &amp; Kultur</text>
+  <text x="184" y="164" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Austausch &amp; Synergien Unvollkommener; Kommunikation, Triebe vs. Regeln, Kultur &amp; externe Speicher.</text>
+  <line x1="762" y1="148" x2="745" y2="148" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,148 746,144 746,152" fill="#b45309"/>
+  <rect x="24" y="212" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="232" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Nur exogen (Agora)</text>
+  <line x1="154" y1="228" x2="166" y2="228" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="194" width="572" height="68" rx="8" fill="#ecfeff" stroke="#67e8f9" stroke-width="1.4"/>
+  <rect x="166" y="194" width="8" height="68" rx="3" fill="#155e75"/>
+  <rect x="184" y="205" width="72" height="20" rx="4" fill="#155e75"/>
+  <text x="220" y="219" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">SCHICHT 4</text>
+  <text x="266" y="220" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Exogener Umweltwandel &amp; offene Nischenkonstruktion</text>
+  <text x="184" y="244" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Eigenständige Umweltdynamik (Tag/Nacht, Klima, Tektonik) im Verbund mit aktiver Nischenveränderung.</text>
+  <line x1="452" y1="193" x2="452" y2="187" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,183 447.5,189 456.5,189" fill="#64748b"/>
+  <line x1="762" y1="228" x2="745" y2="228" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,228 746,224 746,232" fill="#b45309"/>
+  <rect x="24" y="292" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="312" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Chiasma &amp; Karyon</text>
+  <line x1="154" y1="308" x2="166" y2="308" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="274" width="572" height="68" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.4"/>
+  <rect x="166" y="274" width="8" height="68" rx="3" fill="#0f766e"/>
+  <rect x="184" y="285" width="72" height="20" rx="4" fill="#0f766e"/>
+  <text x="220" y="299" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">SCHICHT 3</text>
+  <text x="266" y="300" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Lebenszyklus, Entwicklungsbauplan &amp; genetische Variation</text>
+  <text x="184" y="324" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Geburt–Lernen–Weitergabe–Tod; Mutation, Variation &amp; Rekombination eröffnen Freiheitsgrade.</text>
+  <line x1="452" y1="273" x2="452" y2="267" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,263 447.5,269 456.5,269" fill="#64748b"/>
+  <line x1="762" y1="308" x2="745" y2="308" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,308 746,304 746,312" fill="#b45309"/>
+  <rect x="24" y="372" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="392" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Sensorium &amp; Agora (2D)</text>
+  <line x1="154" y1="388" x2="166" y2="388" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="354" width="572" height="68" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+  <rect x="166" y="354" width="8" height="68" rx="3" fill="#047857"/>
+  <rect x="184" y="365" width="72" height="20" rx="4" fill="#047857"/>
+  <text x="220" y="379" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">SCHICHT 2</text>
+  <text x="266" y="380" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Latentes Weltmodell &amp; Transferlernen (JEPA-Prinzip)</text>
+  <text x="184" y="404" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Vorhersage zₜ₊₁ = f(zₜ, aₜ) für Außenwelt &amp; Eigenzustand; kontextfremder Transfer &amp; Weitergabe.</text>
+  <line x1="452" y1="353" x2="452" y2="347" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,343 447.5,349 456.5,349" fill="#64748b"/>
+  <line x1="762" y1="388" x2="745" y2="388" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,388 746,384 746,392" fill="#b45309"/>
+  <rect x="24" y="452" width="130" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="472" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="600" fill="#334155">Idealisiert in 2D</text>
+  <line x1="154" y1="468" x2="166" y2="468" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <rect x="166" y="434" width="572" height="68" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="166" y="434" width="8" height="68" rx="3" fill="#334155"/>
+  <rect x="184" y="445" width="72" height="20" rx="4" fill="#334155"/>
+  <text x="220" y="459" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="700" fill="#ffffff">SCHICHT 1</text>
+  <text x="266" y="460" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="700" fill="#0f172a">Gestalt, Energiehaushalt &amp; Verschleiß</text>
+  <text x="184" y="484" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.0" fill="#334155">Substratneutrale Selbsterhaltung: endliche Energie, Abnutzung, Wartung &amp; eigene Existenzrelevanz.</text>
+  <line x1="452" y1="433" x2="452" y2="427" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="452,423 447.5,429 456.5,429" fill="#64748b"/>
+  <line x1="762" y1="468" x2="745" y2="468" stroke="#b45309" stroke-width="1.6"/>
+  <polygon points="740,468 746,464 746,472" fill="#b45309"/>
+  <rect x="762" y="114" width="174" height="388" rx="10" fill="url(#frictionGrad)"/>
+  <text x="849" y="140" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#fed7aa">DURCHDRINGENDE REGEL</text>
+  <text x="849" y="165" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="15.2" font-weight="800" fill="#ffffff">REIBUNG &amp; ANTRIEB</text>
+  <line x1="784" y1="180" x2="914" y2="180" stroke="rgba(255,255,255,0.32)" stroke-width="1"/>
+  <text x="849" y="206" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Nichtgleichgewicht &amp;</text>
+  <text x="849" y="224" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">Mangelzustände</text>
+  <text x="849" y="252" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Endlicher Lebenszyklus:</text>
+  <text x="849" y="270" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">Geburt, Erneuerung, Tod</text>
+  <text x="849" y="298" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Verschleiß, Knappheit</text>
+  <text x="849" y="316" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">&amp; Katastrophen</text>
+  <text x="849" y="344" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Parasiten, Rivalität</text>
+  <text x="849" y="362" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">&amp; sozialer Konflikt</text>
+  <text x="849" y="390" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#fff7ed">Vorhersagefehler &amp;</text>
+  <text x="849" y="408" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="400" fill="#ffedd5">offener Wissensdurst</text>
+  <line x1="784" y1="456" x2="914" y2="456" stroke="rgba(255,255,255,0.32)" stroke-width="1"/>
+  <text x="849" y="476" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.2" font-weight="600" fill="#fde68a">Reibung + Antrieb halten</text>
+  <text x="849" y="491" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="10.2" font-weight="600" fill="#fde68a">alle 5 Schichten in Bewegung</text>
+  <rect x="24" y="520" width="912" height="32" rx="6" fill="#0f172a"/>
+  <text x="480" y="540" text-anchor="middle" font-family='"Segoe UI", Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" fill="#f8fafc">Pragmatische epistemische Prüfinstanz: Physikalische Realität — kausale Vorhersage, Bestehen &amp; Entdeckung jenseits anthropozentrischer Benchmarks.</text>
+</svg>
+<div class="figure-caption">Abbildung 1: Fünf-Schichten-Arbeitsmodell im Zusammenspiel von Reibung und Antrieb</div></div>
+<h3>Schicht 1: Gestalt, Energiehaushalt und Verschleiß</h3>
+<p>In biologischer Sprache wird die Grundlage von Handlungsfähigkeit meist als <em>Körper, Stoffwechsel und Verwundbarkeit</em> beschrieben. Um die Architektur substratneutral zu halten — anwendbar auf physische Robotik, biologische Organismen wie auch bio-hybride Systeme — fassen wir Schicht 1 allgemeiner als <strong>Gestalt, Energiehaushalt und Verschleiß</strong>.</p>
+<p>Ein adaptiver Akteur existiert nicht als zustandslose Funktion auf fremder Hardware, die nach jeder Episode kostenlos zurückgesetzt wird. Er besitzt eine physische Gestalt mit begrenztem Energiehaushalt, materieller Abnutzung und dem Risiko irreversiblen Ausfalls, sofern er seine Struktur nicht aktiv erhält. Schicht 1 ist bewusst allgemeiner und schwächer formuliert als strenge biologische Autopoiese (Maturana &amp; Varela, 1980), die organisationell geschlossene Selbstproduktion verlangt: Schicht 1 erfordert <strong>aktive Selbsterhaltung</strong> gegen Abbau. Wie in Theorien adaptiver Autonomie herausgearbeitet (Di Paolo, 2005), entsteht <strong>intrinsische Bedeutung (Valenz)</strong> — der reale Unterschied zwischen förderlichen und schädlichen Zuständen —, sobald diese gefährdete Selbsterhaltung mit <em>Adaptivität</em>, also aktiver Selbstregulation gegenüber den eigenen Überlebensgrenzen, verbunden ist, ohne dass ein Programmierer eine künstliche Belohnungszahl vorgeben muss.</p>
+<h3>Schicht 2: Latentes Weltmodell, Transferlernen und soziale Weitergabe (JEPA-Prinzip)</h3>
+<p>Sobald ein System mit physischer Gestalt seinen Energiehaushalt und Verschleiß in einer komplexen Umwelt aktiv steuern muss, genügen starre Reflexe nicht mehr. Schicht 2 stattet den Akteur mit einem kompakten latenten Weltmodell nach dem handlungsabhängigen JEPA-Prinzip aus: Ein Encoder überführt sowohl <strong>exterozeptive</strong> Sinneseindrücke (äußere physikalische Umwelt) als auch <strong>interozeptive</strong> Eigenzustände (Energiereserven, Verschleiß, mechanische oder thermische Belastung) in einen gemeinsamen latenten Zustand <i>z<sub>t</sub></i>, während ein Prädiktor <i>z<sub>t+1</sub> = f(z<sub>t</sub>, a<sub>t</sub>)</i> schätzt.</p>
+<p>Die gemeinsame Abbildung von Außenwelt und Eigenzustand ist vereinbar mit interozeptiver prädiktiver Verarbeitung (Seth, 2013) und aktiver Inferenz (Friston, 2010), wobei letztere zusätzlich Präferenz-Prioren und Handlungswahl über erwartete freie Energie festlegt (Friston et al., 2017). Entscheidend ist jedoch: <strong>Der Vorhersagefehler (Versuch und Irrtum) ist nicht der einzige Motor des Lernens auf Schicht 2.</strong> Höhere Intelligenz beruht ebenso auf <strong>kontextübergreifendem Transfer</strong> — der Fähigkeit, Erkenntnisse aus einem Bereich mit einem anderen zu verknüpfen — sowie, im Zusammenspiel mit den Schichten 3 und 5, auf <strong>angeleiteter Weitergabe</strong> durch Fürsorge für Nachkommen, Unterricht und externe Speicher wie Schrift.</p>
+<p>Der <em>Representation Collapse</em> ist das technische Spiegelbild unserer Kernthese. Ein selbstüberwachtes System, das sein Vorhersageziel selbst erzeugt und nur den eigenen Fehler minimiert, findet ohne Gegenmaßnahmen den bequemsten Ausweg darin, die Augen zu schließen und alles auf denselben Zustand abzubilden. Der gemessene Fehler sinkt auf null, doch die reale Reibung bleibt: Energie schwindet, Verschleiß schreitet fort. (Diese repräsentationale Blindheit ergänzt das verhaltensbezogene <em>Dark-Room-Problem</em> der aktiven Inferenz, bei dem ein Akteur Reize gänzlich meidet; Friston, Thornton &amp; Clark, 2012.) Heutige Verfahren verhindern den Kollaps wirksam durch Regularisierung oder asymmetrische Encoder (Bardes, Ponce &amp; LeCun, 2022). Sie erzwingen jedoch nur, <em>dass</em> ein System unterscheidet, nicht, <em>welche</em> Unterschiede für seine eigene Existenz zählen. Theoretische Ergebnisse zeigen, dass mitgelernte Zusatzaufgaben bestimmen, welche latenten Unterschiede erhalten bleiben (Yu et al., 2025). Unsere Hypothese ist, dass Energiehaushalt und Verschleiß diese Rolle aus dem System selbst heraus übernehmen können — sofern ihre <em>tatsächliche</em> physische Veränderung vorhergesagt werden muss und nicht nur ihre kollabierbare latente Kodierung. Auch dies bewahrt nur überlebenswichtige Unterschiede und erzeugt damit eine spezifische <em>Umwelt</em>, keine vollständige Abbildung der Realität.</p>
+<h3>Schicht 3: Endlicher Lebenszyklus, Entwicklungsbauplan und genetische Variation</h3>
+<p>Biologische Evolution optimiert kein unsterbliches Netz bis in alle Ewigkeit und vererbt auch keine fertigen Synapsengewichte. Sie operiert über <strong>endliche Lebenszyklen — Geburt, Entwicklung, Lernen, Fortpflanzung und Produktion, Lehren und Weitergabe sowie Tod</strong>. Unsere Hypothese ist, dass diese Begrenzung kein Makel ist, sondern eine Bedingung dafür, dass Systeme nicht in veralteten Mustern erstarren und echte Erneuerung über Generationen stattfindet.</p>
+<p>Über Generationen hinweg kodiert ein kompaktes Genom <strong>Entwicklungsbaupläne</strong> (<em>Genomic Bottleneck</em>; Zador, 2019), geformt durch das gesamte Spektrum evolutionärer Mechanismen — <strong>Mutation, stehende Variation, chromosomale Rekombination und Selektion</strong> — einschließlich Wechselwirkungen, bei denen der genetische Hintergrund die Ausprägung anderer Loci mitbestimmt. Wie <em>Chiasma</em> und <em>Karyon</em> zeigten, schadet der direkte Teilgraphenschnitt evolvierter rekurrenter Netze der Fitness (während Aktivitätsabgleich in <em>Sensorium</em> Kreuzungsverluste getrennter Gründer behob), und positionshomologe diploide Chromosomen mit indirekter Morphogenese vermeiden diesen Schaden bei gleichzeitiger Reinigung partiell rezessiver Mutationslast. Wesentlich ist: Entwicklungsbaupläne reglementieren das Weltmodell nicht starr, sondern <strong>eröffnen strukturierte Freiheitsgrade</strong>, innerhalb derer jeder Nachkomme im eigenen Leben sein Weltmodell ausbildet.</p>
+<h3>Schicht 4: Exogener Umweltwandel und offene Nischenkonstruktion</h3>
+<p>Eine sich entwickelnde Umwelt verändert sich entlang zweier gekoppelter Achsen. Erstens wandeln <strong>exogene physikalische Prozesse</strong> — Tag-Nacht-Zyklen, Jahreszeiten, Klimawandel, Tektonik und Ressourcenverschiebungen — die Lebensbedingungen völlig unabhängig vom Handeln der Akteure. Zweitens verändern Akteure durch <strong>Nischenkonstruktion</strong> (Odling-Smee, Laland &amp; Feldman, 2003) ihren Lebensraum selbst — durch Werkzeuge, Bauten, veränderte Stoffflüsse und neue Nischen —, sodass die Umweltkomplexität mit den Fähigkeiten der Population mitwächst (<em>Open-Ended Evolution</em>; Stanley, Lehman &amp; Soros, 2017).</p>
+<p>Diese doppelte Dynamik beantwortet auch einen wichtigen Einwand gegen <em>Agora</em>: Unsere 2D-Simulation enthielt bereits exogene Regelwechsel, Stürme, Diebstahl und überlappende endliche Generationen (<code>max_age = 2</code>) und lieferte dennoch ein Null-Gesamtergebnis. <em>Agora</em> legt nahe, dass <strong>von außen aufgesetzte Reibung in fester 2D-Geometrie allein nicht genügt</strong>; neben der geringen Dimensionalität fehlte vor allem die aktive Nischenkonstruktion. Unsere Arbeitshypothese ist daher, dass Reibung erst dann generativ wirkt, wenn Akteure die physischen Quellen dieser Reibung selbst umgestalten können (Schicht 4).</p>
+<h3>Schicht 5: Gegenseitige Weltmodellierung, Gesellschaft und Kultur</h3>
+<p>Teilen sich mehrere unvollkommene Akteure — jeweils begrenzt in Wahrnehmung, Energie und Lebensdauer — eine sich wandelnde Welt, genügt die Vorhersage unbelebter Physik nicht mehr. Soziale Interaktion entsteht als <strong>Austausch und Synergie der Unvollkommenen</strong>: Akteure müssen andere vorhersagende Akteure modellieren und dabei individuelle Triebe gegen gemeinsame Regeln, gesellschaftliche Strukturen und kulturelle Institutionen ausbalancieren.</p>
+<p>Kommunikation, Vertrauen, Täuschungserkennung, Lehre, externe Wissensspeicher (wie Schrift und Archive) und kumulative kulturelle Koordination entstehen auf Schicht 5 als geerdete Mechanismen, um begrenzte individuelle Weltmodelle abzugleichen und zu erweitern. Metaphysische Fragen erkennen wir ausdrücklich als eigenständigen Bereich an, klammern sie jedoch innerhalb dieses empirisch ausgerichteten Arbeitsmodells bewusst aus.</p>
+<h3>Die durchdringende Regel über alle Schichten: Reibung im Verbund mit innerem Antrieb</h3>
+<p>Wir definieren <strong>Reibung</strong> operativ als <em>jede anhaltende, kostspielige Diskrepanz zwischen einem Akteur und seinen physischen, ökologischen oder sozialen Bedingungen</em>. Entscheidend ist: Reibung ist <strong>kein Selbstzweck</strong> und erzeugt für sich allein keine Bewegung; sie wirkt erst im Zusammenspiel mit <strong>innerem Antrieb</strong> — dem Bestreben eines selbsterhaltenden Systems, einen Zustand der Unzulänglichkeit oder ungelösten Ungewissheit zu überwinden, wie es rechnerisch in der Forschung zu intrinsischer Motivation untersucht wird (Oudeyer &amp; Kaplan, 2007; Schmidhuber, 2010):</p>
+<ul><li><strong>Auf Schicht 1:</strong> Thermodynamisches Nichtgleichgewicht, Verschleiß, Energiemangel sowie physische Schadenssignale erzeugen den Grundantrieb, Mangelzustände zu beheben und Integrität zu wahren.</li><li><strong>Auf Schicht 2:</strong> Nicht erfüllte Vorhersagen erzeugen kognitive Reibung im Verbund mit einem epistemischen Antrieb — Neugier und Wissensdurst, der im Gegensatz zu physiologischem Hunger durch Antworten nicht zwangsläufig erlischt, sondern <strong>mit jeder beantworteten Frage größer werden kann</strong>, weil neue offene Räume sichtbar werden. Neben dem Vorhersagefehler erweitern kontextfremder Transfer und soziale Weitergabe das lebenszeitliche Lernen.</li><li><strong>Auf Schicht 3:</strong> Endliche Lebensdauer, Mutationslast, Krankheitserreger und Wirt-Parasit-Koevolution (Hamilton, 1980; Bell, 1982; neben makroevolutionärer Red-Queen-Dynamik, Van Valen, 1973) treffen auf den evolutionären Antrieb nach Fortpflanzung und Linienerhalt, verhindern dauerhafte Erstarrung eines Genotyps und erzwingen Erneuerung über Generationen.</li><li><strong>Auf Schicht 4:</strong> Exogene Katastrophen, Klimawandel und Ressourcenkonkurrenz treffen auf explorative Umgestaltung des Lebensraums, verhindern ökologischen Stillstand und belohnen neue Lösungen.</li><li><strong>Auf Schicht 5:</strong> Rivalität, Interessenkonflikte, Täuschung sowie das Spannungsfeld zwischen individuellen Trieben und gesellschaftlichen Regeln treffen auf den Antrieb nach Koordination und sozialer Verlässlichkeit, verhindern triviale Gleichförmigkeit und treiben Prüfmechanismen, Normen und kumulative Kultur voran.</li></ul>
+<hr>
+<h2>5. Jenseits von Weltmodellen: Unsicherheit, Verständnisgrenzen und Substratfrage</h2>
+<h3>5.1 Selbstmodellierung sowie aleatorische und epistemische Unsicherheit</h3>
+<p>Ein Weltmodell bildet äußere Dynamiken und den eigenen physischen Zustand ab. Ein weiterer qualitativer Sprung entsteht, wenn ein System <strong>sich selbst als begrenzten, fehlbaren Modellierer</strong> repräsentiert und zwischen <strong>aleatorischer Unsicherheit</strong> (nicht reduzierbarer Zufälligkeit der Umwelt) und <strong>epistemischer Unsicherheit</strong> (Unvollständigkeit des eigenen Modells) unterscheidet. Genau diese Unterscheidung trägt gezielte Erkundung, Selbstkritik und systematische Forschung.</p>
+<h3>5.2 Jenseits vollständiger menschlicher Durchdringung: Erkennen und Nutzen, was uns übersteigt</h3>
+<p>Die folgenreichste Konsequenz beim Verlassen des anthropozentrischen Rahmens ist nicht technischer, sondern kognitiver Natur. Eine Intelligenz, die menschliche Wahrnehmung und menschliches Denken ergänzt und übertrifft, <strong>wird voraussichtlich die Kapazität eines einzelnen menschlichen Gehirns übersteigen, sie vollständig aus ersten Prinzipien zu durchschauen</strong>. (Undurchschaubarkeit allein ist dabei kein Merkmal allgemeiner Intelligenz — schon heute überblickt kein einzelner Mensch alle inneren Pfade eines großen Sprachmodells vollständig.)</p>
+<p>Menschen bleiben durchaus fähig, eine solche Intelligenz an ihren physischen und prädiktiven Wirkungen zu <strong>erkennen</strong>, ihre Ergebnisse zu <strong>nutzen</strong> und mithilfe von <strong>Hilfsmitteln</strong> — formalen Prüfverfahren, Messinstrumenten und Teilmodellen — ein ausschnitthaftes Verständnis zu gewinnen. Innerhalb der modernen Wissenschaft war dies im Grunde schon immer so: Kein Mensch erfasst Quantenfelder unmittelbar sinnlich oder überblickt die gesamte Mathematik ohne Werkzeuge. Was den Übergang zu wirklich allgemeiner künstlicher Intelligenz jedoch kaum überdauert, ist die Erwartung, der Mensch könne als Konstrukteur dauerhaft ein universelles Verständnis jedes inneren Vorgangs behalten. Gerade weil praktische Aufsicht teilweise auf Teilverständnis angewiesen bleibt, werden <strong>externe Prüfverfahren und empirische Tests, die kein vollständiges inneres Verständnis voraussetzen</strong>, umso wichtiger.</p>
+<h3>5.3 Das Paradoxon des externen Initiators und die Grenzen menschlichen Denkens</h3>
+<p>Jede von Menschen gebaute Simulation steht vor dem <strong>Paradoxon des externen Initiators</strong>: Geben Forschende Physik, Energiegleichungen und Zielgrößen von außen vor, übernimmt die simulierte Welt unvermeidlich den Denkhorizont ihrer Konstrukteure. Menschliches Denken arbeitet naturgemäß in klaren Gegensätzen — Ursache und Wirkung, Konstrukteur und Werkzeug, Anfang und Ende —, während biologische Evolution auf zirkulärer Kausalität beruht, in der physikalische Gesetze, Energieflüsse und Reibung selbstorganisierende Systeme tragen, die ihre eigenen Zielgrößen von innen heraus erzeugen. Wir erkennen deshalb an, dass unser eigenes Denken durch unsere evolutionäre <em>Umwelt</em> begrenzt ist. Genau diese nüchterne Einsicht macht deutlich, warum eine Intelligenz, die unsere Grenzen ergänzen und übertreffen soll, an der physikalischen Realität selbst verankert sein muss statt allein in von Hand vorgegebenen Regeln oder menschlicher Dokumentation.</p>
+<h3>5.4 Die offene Substratfrage</h3>
+<p>Über die konkreten 2D-Simulationen hinaus berührt dieses Forschungsprogramm eine grundsätzliche Perspektive: Ob adaptive Intelligenz dauerhaft auf klassische Rechenzentrums-Hardware beschränkt bleibt oder langfristig die Energieeffizienz, Selbstreparatur und lebendige Verkörperung biologischer beziehungsweise bio-hybrider Substrate aufgreift — eine Frage an der Schnittstelle von verkörperter KI, Entwicklungsbiologie und aktiver Inferenz (Bongard &amp; Levin, 2021), bei der künstliche Systeme nicht als abgetrennte Maschinen, sondern als Teil einer gemeinsamen Lebenswelt denkbar werden.</p>
+<hr>
+<h2>6. Forschungsagenda und offene Einladung</h2>
+<p>Während der Luminea-Zyklus 2026 für den direkten neuronalen Teilgraphenschnitt eine klare Widerlegung lieferte (<em>Chiasma</em>) und mit überschaubarem Cloud-Aufwand lief (rund 26 A100-GPU-Stunden über <em>Karyon</em> und <em>Agora</em>), führen wir die breiteren Nullbefunde zur Mehr-Säulen-Synergie vor allem auf die Grenzen kompakter 2D-Arenen zurück. Damit das hier skizzierte Arbeitsmodell <strong>strikt falsifizierbar</strong> bleibt und nicht gegen Gegenbelege immunisiert wird, benennen wir seine übergeordnete Widerlegungsbedingung ausdrücklich: <strong>Das Modell wäre erschüttert, wenn ein verkörperter Agent mit latentem Weltmodell, aber ohne strukturellen Verschleiß, Generationenfolge und Nischenkonstruktion, bei der Anpassung an neuartige Regime mit dem vollen Mehrschichtsystem gleichzieht oder es übertrifft.</strong></p>
+<p>Konkret schlagen wir vier falsifizierbare Folgeexperimente für Forschungsgruppen mit größeren GPU-Clustern und realitätsnahen 3D- oder Robotik-Umgebungen vor:</p>
+<ol><li><strong>Latente Weltmodelle gegen Rohsensor-Vorhersage in 3D-Physik (Schicht 2):</strong> In einer GPU-beschleunigten 3D-Physik-Engine (z. B. MuJoCo MJX) mit gegliederten Körpern, Sichtverdeckung und Oberflächenrauschen werden (a) rein reaktive Steuerungsnetze, (b) Rohsensor-Vorwärtsmodelle (wie in <em>Agora</em>) und (c) kompakte handlungsabhängige JEPA-Prädiktoren bei gleichem Parameter- und Rechenbudget verglichen. <em>Falsifikationsbedingung:</em> Die Hypothese gilt als widerlegt, wenn Rohsensor-Vorhersage bei steigender Wahrnehmungsdimension und unvorhersehbarem Hintergrundrauschen mit latenter JEPA-Vorhersage gleichzieht oder sie übertrifft.</li><li><strong>Interozeptive Kopplung und Kollaps-Erdung unter strukturellem Verschleiß (Schicht 1 × Schicht 2):</strong> Einführung realer struktureller Abnutzung, lokaler Aktor-Degradation und endlicher Energiereserven in verkörperte 3D-Agenten. Bei <strong>identischem Energie-/Erhaltungs-Belohnungssignal</strong> in beiden Armen — wobei der rein exterozeptive Arm das Energiesignal ausschließlich als Belohnung und <em>nicht</em> als Sensoreingabe erhält — werden gemeinsame exterozeptiv-interozeptive Weltmodelle gegen rein exterozeptive Weltmodelle nach neuartigen physischen Schäden (z. B. eingeschränktem Gelenk oder veränderter Reibung) verglichen. <em>Falsifikationsbedingungen:</em> Die Schicht-1–2-Kopplung ist widerlegt, wenn rein exterozeptive Modelle sich ebenso schnell oder schneller erholen; die Kollaps-Hypothese ist widerlegt, wenn ein durch reale Energie- und Verschleißvorhersage geerdetes Modell überlebensrelevante Unterschiede nicht besser bewahrt als ein nur regularisiertes Modell.</li><li><strong>Endliche Lebenszyklen und Entwicklungs-Rekombination für Weltmodell-Architekturen (Schicht 2 × Schicht 3):</strong> Übertragung positionshomologer diploider Genome (wie in <em>Karyon</em> validiert) auf die <em>Entwicklungsparameter</em> (Encoder-Topologie, Sensoranordnung, Plastizitätsraten, interozeptive Gewichtung) von Agenten, die im eigenen Leben ein kompaktes JEPA-Weltmodell trainieren, während sich 3D-Morphologie oder Umweltphysik über Generationen verschieben — sauber getrennt in zwei Vergleiche: (a) unsterbliche, fortlaufend feinabgestimmte Agenten gegen sterbliche klonale Agenten und (b) sterbliche klonale gegen sterbliche meiotisch-diploide Agenten. Anders als im lastfreien 2D-<em>Karyon</em> erwarten wir, dass kombinatorische 3D-Morphologie- und Physikwechsel höherdimensionale Epistasis erzeugen, in der Rekombination von Entwicklungsprioren Vorteile bringt. <em>Falsifikationsbedingungen:</em> Endliche Lebenszyklen liefern keinen Mehrwert, wenn unsterbliche Agenten ohne Erstarrung ebenso gut anpassen; meiotische Rekombination liefert keinen Mehrwert, wenn sterbliche klonale Linien über 3D-Morphologiewechsel hinweg mit diploider Meiose gleichziehen.</li><li><strong>Exogener Wandel und veränderbare 3D-Nischen in Mehr-Agenten-Populationen (Schicht 4 × Schicht 5):</strong> Populationen weltmodellierender Agenten in einer 3D-Arena mit exogenen Umweltzyklen, beweglichen Hindernissen, gemeinsamen Werkzeugen, asymmetrischen Ressourcen und anhaltendem Verschleiß. Verglichen werden in einem <strong>2×2-Design</strong> veränderbare gegen feste Arenen sowie Gruppen mit gegen Gruppen ohne Signal- und Beobachtungslern-Kanäle. <em>Falsifikationsbedingungen:</em> Die Schicht-4-Hypothese ist widerlegt, wenn Populationen in veränderbaren Arenen bei gleicher exogener Reibung keine höhere Anpassungsfähigkeit entwickeln als in festen; die Schicht-5-Hypothese ist widerlegt, wenn Gruppen mit diesen Kanälen selbst bei koordinationspflichtigen Aufgaben nicht besser abschneiden als Vergleichsgruppen ohne sie.</li></ol>
+<p>Sämtliche Codebasen, Rohdatensätze, Prüfskripte sowie die kryptografischen Präregistrierungen der drei präregistrierten Studien des Luminea-Zyklus 2026 sind dauerhaft unter offenen Lizenzen (Apache-2.0 / CC-BY-4.0) auf GitHub und bei CERN/Zenodo archiviert. Unabhängige Forschende und größere Labore sind eingeladen, diesen Entwurf zu prüfen, weiterzuentwickeln oder empirisch zu widerlegen.</p>
+<hr>
+<h2>Literaturverzeichnis</h2>
+<ul><li>Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., &amp; Ballas, N. (2023). Self-supervised learning from images with a Joint-Embedding Predictive Architecture. <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, 15619–15629.</li><li>Assran, M., Bardes, A., Fan, D., Garrido, Q., Howes, R., Komeili, M., Muckley, M., Rizvi, A., Roberts, C., Sinha, K., Zholus, A., Arnaud, S., Gejji, A., Martin, A., Hogan, F. R., Dugas, D., Bojanowski, P., Khalidov, V., Labatut, P., Massa, F., Szafraniec, M., Krishnakumar, K., Li, Y., Ma, X., Chandar, S., Meier, F., LeCun, Y., Rabbat, M., &amp; Ballas, N. (2025). V-JEPA 2: Self-supervised video models enable understanding, prediction and planning. <em>arXiv preprint arXiv:2506.09985</em>.</li><li>Bardes, A., Ponce, J., &amp; LeCun, Y. (2022). VICReg: Variance-invariance-covariance regularization for self-supervised learning. <em>International Conference on Learning Representations (ICLR)</em>.</li><li>Bardes, A., Garrido, Q., Ponce, J., Chen, X., Rabbat, M., LeCun, Y., Assran, M., &amp; Ballas, N. (2024). Revisiting feature prediction for learning visual representations from video. <em>Transactions on Machine Learning Research (TMLR)</em>.</li><li>Bell, G. (1982). <em>The Masterpiece of Nature: The Evolution and Genetics of Sexuality</em>. Berkeley: University of California Press.</li><li>Bongard, J., &amp; Levin, M. (2021). Living things are not (20th century) machines: Updating mechanism metaphors in light of the modern science of machine behavior. <em>Frontiers in Ecology and Evolution</em>, 9, 650726.</li><li>Di Paolo, E. A. (2005). Autopoiesis, adaptivity, teleology, agency. <em>Phenomenology and the Cognitive Sciences</em>, 4(4), 429–452.</li><li>Friston, K. (2010). The free-energy principle: A unified brain theory? <em>Nature Reviews Neuroscience</em>, 11(2), 127–138.</li><li>Friston, K., Thornton, C., &amp; Clark, A. (2012). Free-energy minimization and the dark-room problem. <em>Frontiers in Psychology</em>, 3, 130.</li><li>Friston, K., FitzGerald, T., Rigoli, F., Schwartenbeck, P., &amp; Pezzulo, G. (2017). Active inference: A process theory. <em>Neural Computation</em>, 29(1), 1–49.</li><li>Hafner, D., Pasukonis, J., Ba, J., &amp; Lillicrap, T. (2023). Mastering diverse domains through world models (DreamerV3). <em>arXiv preprint arXiv:2301.04104</em>.</li><li>Hamilton, W. D. (1980). Sex versus non-sex versus parasite. <em>Oikos</em>, 35(2), 282–290.</li><li>Hansen, N., Su, H., &amp; Wang, X. (2024). TD-MPC2: Scalable, robust world models for continuous control. <em>International Conference on Learning Representations (ICLR)</em>.</li><li>Keramati, M., &amp; Gutkin, B. (2014). Homeostatic reinforcement learning for integrating reward collection and physiological stability. <em>eLife</em>, 3, e04811.</li><li>LeCun, Y. (2022). A path towards autonomous machine intelligence (Version 0.9.2). <em>OpenReview Preprint</em>.</li><li>Maturana, H. R., &amp; Varela, F. J. (1980). <em>Autopoiesis and Cognition: The Realization of the Living</em>. Dordrecht: D. Reidel Publishing.</li><li>Odling-Smee, F. J., Laland, K. N., &amp; Feldman, M. W. (2003). <em>Niche Construction: The Neglected Process in Evolution</em>. Princeton: Princeton University Press.</li><li>Oudeyer, P.-Y., &amp; Kaplan, F. (2007). What is intrinsic motivation? A typology of computational approaches. <em>Frontiers in Neurorobotics</em>, 1, 6.</li><li>Schmidhuber, J. (2010). Formal theory of creativity, fun, and intrinsic motivation (1990–2010). <em>IEEE Transactions on Autonomous Mental Development</em>, 2(3), 230–247.</li><li>Schrittwieser, J., Antonoglou, I., Hubert, T., Simonyan, K., Sifre, L., Schmitt, S., Guez, A., Lockhart, E., Hassabis, D., Graepel, T., Lillicrap, T., &amp; Silver, D. (2020). Mastering Atari, Go, chess and shogi by planning with a learned model (MuZero). <em>Nature</em>, 588(7839), 604–609.</li><li>Schweizer, M. (2026a). <em>Two-Stage Residual Fitting Across Language Models and Reusable Code Tools for Symbolic Law Discovery: An Exploratory Benchmark and Methodological Audit (Prüfstein)</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.24832775</code></li><li>Schweizer, M. (2026b). <em>Sensorium: Sensorimotor Efference Coupling, Activity-Aligned Neural Recombination, Receiver Signal Filtering, and Valence-Reversal Adaptation Under Individual Sensory Distortion</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.24982881</code></li><li>Schweizer, M. (2026c). <em>Chiasma: Subgraph Recombination, Clonal Interference, and Irreversible Mutational Load in Variable-Topology Recurrent Neural Agents</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25014818</code></li><li>Schweizer, M. (2026d). <em>Karyon: Diploid Developmental Genetics, Emergent Functional Dominance, and Meiotic Recombination in Evolving Recurrent Neural Controllers</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25094649</code></li><li>Schweizer, M. (2026e). <em>Agora: Diploid Developmental Genetics, Active Perception, Prediction-Gated Plasticity, and Social Coevolution in Multi-Agent Recurrent Neural Populations</em>. Luminea Research / Zenodo. <code>https://doi.org/10.5281/zenodo.25501976</code></li><li>Seth, A. K. (2013). Interoceptive inference, emotion, and the embodied self. <em>Trends in Cognitive Sciences</em>, 17(11), 565–573.</li><li>Stanley, K. O., Lehman, J., &amp; Soros, L. (2017). Open-endedness: The last grand challenge you&#x27;ve never heard of. <em>O&#x27;Reilly Radar</em>.</li><li>Van Valen, L. (1973). A new evolutionary law. <em>Evolutionary Theory</em>, 1, 1–30.</li><li>von Uexküll, J. (1909). <em>Umwelt und Innenwelt der Tiere</em>. Berlin: Julius Springer.</li><li>Yu, J., Chen, S., Liu, M., Horiuchi, N., Braverman, V., Xu, Z., Haramati, D., &amp; Balestriero, R. (2025). Why and how auxiliary tasks improve JEPA representations. <em>arXiv preprint arXiv:2509.12249</em>.</li><li>Zador, A. M. (2019). A critique of pure learning and what artificial neural networks can learn from animal brains. <em>Nature Communications</em>, 10, 3770.</li></ul>
+  </article>
+</body>
+</html>

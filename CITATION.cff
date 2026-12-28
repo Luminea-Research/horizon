@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "World Models Are Not Enough: Friction, Physical Form, and Developmental Evolution Beyond the Anthropocentric Frame"
+message: "If you reference this conceptual position paper and research agenda, please cite it using the metadata below."
+type: article
+version: "1.0.0"
+date-released: "2026-12-28"
+url: "https://luminea-research.org"
+repository-code: "https://github.com/Luminea-Research/horizon"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Schweizer"
+    given-names: "Martin"
+    affiliation: "Luminea Research — Independent AI Research, Munich, Germany"
+keywords:
+  - world-models
+  - JEPA
+  - representation-collapse
+  - embodied-ai
+  - developmental-evolution
+  - niche-construction
+  - active-inference
+  - artificial-life
+  - position-paper
